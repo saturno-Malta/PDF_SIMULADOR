@@ -1,0 +1,798 @@
+# Gabaritos Detectados por Cor de Destaque Azul
+
+## Arquivo: MD-102-Questão-Diretas-16-11-2026-_363_-2.html
+
+- **Página 2 (`imagens/img_59.png`):**
+- **Página 3 (`imagens/img_60.png`):**
+- **Página 4 (`imagens/img_61.png`):**
+- **Página 5 (`imagens/img_62.png`):**
+  - `[MARCADO]` ico: Que: ame A) Tópico 1
+- **Página 6 (`imagens/img_63.png`):**
+- **Página 7 (`imagens/img_64.png`):**
+- **Página 8 (`imagens/img_65.png`):**
+- **Página 9 (`imagens/img_66.png`):**
+- **Página 10 (`imagens/img_67.png`):**
+- **Página 11 (`imagens/img_68.png`):**
+- **Página 12 (`imagens/img_69.png`):**
+- **Página 13 (`imagens/img_70.png`):**
+- **Página 14 (`imagens/img_71.png`):**
+- **Página 15 (`imagens/img_72.png`):**
+- **Página 16 (`imagens/img_73.png`):**
+- **Página 17 (`imagens/img_74.png`):**
+- **Página 18 (`imagens/img_75.png`):**
+- **Página 19 (`imagens/img_76.png`):**
+- **Página 20 (`imagens/img_77.png`):**
+- **Página 21 (`imagens/img_78.png`):**
+- **Página 22 (`imagens/img_79.png`):**
+- **Página 23 (`imagens/img_80.png`):**
+- **Página 24 (`imagens/img_81.png`):**
+- **Página 25 (`imagens/img_82.png`):**
+- **Página 26 (`imagens/img_83.png`):**
+- **Página 27 (`imagens/img_84.png`):**
+- **Página 28 (`imagens/img_85.png`):**
+- **Página 29 (`imagens/img_86.png`):**
+- **Página 30 (`imagens/img_87.png`):**
+- **Página 31 (`imagens/img_88.png`):**
+- **Página 32 (`imagens/img_89.png`):**
+- **Página 33 (`imagens/img_90.png`):**
+- **Página 34 (`imagens/img_91.png`):**
+- **Página 35 (`imagens/img_92.png`):**
+- **Página 36 (`imagens/img_93.png`):**
+- **Página 37 (`imagens/img_94.png`):**
+- **Página 38 (`imagens/img_95.png`):**
+- **Página 39 (`imagens/img_96.png`):**
+- **Página 40 (`imagens/img_97.png`):**
+- **Página 41 (`imagens/img_98.png`):**
+- **Página 42 (`imagens/img_99.png`):**
+- **Página 43 (`imagens/img_100.png`):**
+- **Página 44 (`imagens/img_101.png`):**
+- **Página 45 (`imagens/img_102.png`):**
+- **Página 46 (`imagens/img_103.png`):**
+- **Página 47 (`imagens/img_104.png`):**
+- **Página 48 (`imagens/img_105.png`):**
+- **Página 49 (`imagens/img_106.png`):**
+- **Página 50 (`imagens/img_107.png`):**
+- **Página 51 (`imagens/img_108.png`):**
+- **Página 52 (`imagens/img_109.png`):**
+- **Página 53 (`imagens/img_110.png`):**
+- **Página 54 (`imagens/img_111.png`):**
+- **Página 55 (`imagens/img_112.png`):**
+- **Página 56 (`imagens/img_113.png`):**
+- **Página 57 (`imagens/img_114.png`):**
+- **Página 58 (`imagens/img_115.png`):**
+- **Página 59 (`imagens/img_116.png`):**
+- **Página 60 (`imagens/img_117.png`):**
+- **Página 61 (`imagens/img_118.png`):**
+- **Página 62 (`imagens/img_119.png`):**
+- **Página 63 (`imagens/img_120.png`):**
+- **Página 64 (`imagens/img_121.png`):**
+- **Página 65 (`imagens/img_122.png`):**
+- **Página 67 (`imagens/img_124.png`):**
+- **Página 68 (`imagens/img_125.png`):**
+- **Página 69 (`imagens/img_126.png`):**
+- **Página 70 (`imagens/img_127.png`):**
+- **Página 71 (`imagens/img_128.png`):**
+- **Página 72 (`imagens/img_129.png`):**
+- **Página 73 (`imagens/img_130.png`):**
+- **Página 74 (`imagens/img_131.png`):**
+- **Página 75 (`imagens/img_132.png`):**
+- **Página 76 (`imagens/img_133.png`):**
+- **Página 77 (`imagens/img_134.png`):**
+- **Página 78 (`imagens/img_135.png`):**
+- **Página 79 (`imagens/img_136.png`):**
+- **Página 80 (`imagens/img_137.png`):**
+- **Página 81 (`imagens/img_138.png`):**
+- **Página 82 (`imagens/img_139.png`):**
+- **Página 83 (`imagens/img_140.png`):**
+- **Página 84 (`imagens/img_141.png`):**
+- **Página 85 (`imagens/img_142.png`):**
+- **Página 86 (`imagens/img_143.png`):**
+- **Página 87 (`imagens/img_144.png`):**
+- **Página 88 (`imagens/img_145.png`):**
+- **Página 89 (`imagens/img_146.png`):**
+- **Página 91 (`imagens/img_148.png`):**
+- **Página 92 (`imagens/img_149.png`):**
+- **Página 93 (`imagens/img_150.png`):**
+- **Página 94 (`imagens/img_151.png`):**
+- **Página 95 (`imagens/img_152.png`):**
+- **Página 96 (`imagens/img_153.png`):**
+- **Página 97 (`imagens/img_154.png`):**
+- **Página 98 (`imagens/img_155.png`):**
+- **Página 99 (`imagens/img_156.png`):**
+  - `[MARCADO]` jestdo nº 89 (Tópi me A)
+- **Página 100 (`imagens/img_157.png`):**
+- **Página 101 (`imagens/img_158.png`):**
+- **Página 102 (`imagens/img_159.png`):**
+- **Página 103 (`imagens/img_160.png`):**
+- **Página 105 (`imagens/img_162.png`):**
+- **Página 106 (`imagens/img_163.png`):**
+- **Página 107 (`imagens/img_164.png`):**
+- **Página 108 (`imagens/img_165.png`):**
+- **Página 109 (`imagens/img_166.png`):**
+- **Página 110 (`imagens/img_167.png`):**
+- **Página 111 (`imagens/img_168.png`):**
+- **Página 112 (`imagens/img_169.png`):**
+- **Página 113 (`imagens/img_170.png`):**
+- **Página 114 (`imagens/img_171.png`):**
+- **Página 115 (`imagens/img_172.png`):**
+- **Página 116 (`imagens/img_173.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 118 (`imagens/img_175.png`):**
+- **Página 120 (`imagens/img_177.png`):**
+- **Página 122 (`imagens/img_179.png`):**
+- **Página 123 (`imagens/img_180.png`):**
+- **Página 124 (`imagens/img_181.png`):**
+- **Página 125 (`imagens/img_182.png`):**
+- **Página 126 (`imagens/img_183.png`):**
+- **Página 127 (`imagens/img_184.png`):**
+- **Página 129 (`imagens/img_186.png`):**
+  - `[MARCADO]` Que: o nº 112( xxame A)
+- **Página 130 (`imagens/img_187.png`):**
+  - `[MARCADO]` ico 1
+- **Página 131 (`imagens/img_188.png`):**
+- **Página 132 (`imagens/img_189.png`):**
+  - `[MARCADO]` Que: jo nº 116 ( xxame A)
+- **Página 133 (`imagens/img_190.png`):**
+- **Página 134 (`imagens/img_191.png`):**
+- **Página 135 (`imagens/img_192.png`):**
+  - `[MARCADO]` Que: xame A)
+- **Página 136 (`imagens/img_193.png`):**
+- **Página 137 (`imagens/img_194.png`):**
+- **Página 138 (`imagens/img_195.png`):**
+- **Página 139 (`imagens/img_196.png`):**
+- **Página 140 (`imagens/img_197.png`):**
+- **Página 141 (`imagens/img_198.png`):**
+- **Página 142 (`imagens/img_199.png`):**
+- **Página 143 (`imagens/img_200.png`):**
+- **Página 144 (`imagens/img_201.png`):**
+- **Página 145 (`imagens/img_202.png`):**
+- **Página 147 (`imagens/img_204.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 148 (`imagens/img_205.png`):**
+- **Página 149 (`imagens/img_206.png`):**
+- **Página 150 (`imagens/img_207.png`):**
+- **Página 151 (`imagens/img_208.png`):**
+- **Página 152 (`imagens/img_209.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 153 (`imagens/img_210.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 155 (`imagens/img_212.png`):**
+- **Página 156 (`imagens/img_213.png`):**
+- **Página 157 (`imagens/img_214.png`):**
+- **Página 158 (`imagens/img_215.png`):**
+- **Página 159 (`imagens/img_216.png`):**
+- **Página 160 (`imagens/img_217.png`):**
+- **Página 161 (`imagens/img_218.png`):**
+- **Página 162 (`imagens/img_219.png`):**
+- **Página 163 (`imagens/img_220.png`):**
+  - `[MARCADO]` pico: Exame A Tópico 1
+- **Página 164 (`imagens/img_221.png`):**
+- **Página 165 (`imagens/img_222.png`):**
+- **Página 166 (`imagens/img_223.png`):**
+- **Página 167 (`imagens/img_224.png`):**
+- **Página 168 (`imagens/img_225.png`):**
+- **Página 169 (`imagens/img_226.png`):**
+- **Página 172 (`imagens/img_229.png`):**
+- **Página 173 (`imagens/img_230.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 174 (`imagens/img_231.png`):**
+- **Página 175 (`imagens/img_232.png`):**
+- **Página 176 (`imagens/img_233.png`):**
+- **Página 177 (`imagens/img_234.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 179 (`imagens/img_236.png`):**
+- **Página 180 (`imagens/img_237.png`):**
+- **Página 181 (`imagens/img_238.png`):**
+- **Página 184 (`imagens/img_241.png`):**
+- **Página 185 (`imagens/img_242.png`):**
+- **Página 186 (`imagens/img_243.png`):**
+- **Página 187 (`imagens/img_244.png`):**
+- **Página 188 (`imagens/img_245.png`):**
+- **Página 189 (`imagens/img_246.png`):**
+- **Página 191 (`imagens/img_248.png`):**
+- **Página 192 (`imagens/img_249.png`):**
+- **Página 194 (`imagens/img_251.png`):**
+- **Página 195 (`imagens/img_252.png`):**
+- **Página 196 (`imagens/img_253.png`):**
+- **Página 197 (`imagens/img_254.png`):**
+- **Página 198 (`imagens/img_255.png`):**
+- **Página 199 (`imagens/img_256.png`):**
+- **Página 200 (`imagens/img_257.png`):**
+  - `[MARCADO]` Revelar solução 9 Discussão O
+- **Página 201 (`imagens/img_258.png`):**
+- **Página 202 (`imagens/img_259.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 203 (`imagens/img_260.png`):**
+- **Página 204 (`imagens/img_261.png`):**
+- **Página 205 (`imagens/img_262.png`):**
+- **Página 206 (`imagens/img_263.png`):**
+- **Página 207 (`imagens/img_264.png`):**
+- **Página 208 (`imagens/img_265.png`):**
+  - `[MARCADO]` o nº 187 ( Tópico 1
+- **Página 209 (`imagens/img_266.png`):**
+- **Página 210 (`imagens/img_267.png`):**
+- **Página 211 (`imagens/img_268.png`):**
+- **Página 212 (`imagens/img_269.png`):**
+- **Página 213 (`imagens/img_270.png`):**
+- **Página 214 (`imagens/img_271.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 215 (`imagens/img_272.png`):**
+- **Página 216 (`imagens/img_273.png`):**
+- **Página 217 (`imagens/img_274.png`):**
+- **Página 218 (`imagens/img_275.png`):**
+- **Página 219 (`imagens/img_276.png`):**
+- **Página 220 (`imagens/img_277.png`):**
+- **Página 221 (`imagens/img_278.png`):**
+- **Página 222 (`imagens/img_279.png`):**
+  - `[MARCADO]` ico 1
+- **Página 223 (`imagens/img_280.png`):**
+- **Página 224 (`imagens/img_281.png`):**
+- **Página 225 (`imagens/img_282.png`):**
+- **Página 226 (`imagens/img_283.png`):**
+- **Página 227 (`imagens/img_284.png`):**
+- **Página 228 (`imagens/img_285.png`):**
+- **Página 229 (`imagens/img_286.png`):**
+- **Página 230 (`imagens/img_287.png`):**
+- **Página 231 (`imagens/img_288.png`):**
+- **Página 232 (`imagens/img_289.png`):**
+- **Página 233 (`imagens/img_290.png`):**
+- **Página 235 (`imagens/img_292.png`):**
+- **Página 236 (`imagens/img_293.png`):**
+- **Página 237 (`imagens/img_294.png`):**
+- **Página 238 (`imagens/img_295.png`):**
+- **Página 239 (`imagens/img_296.png`):**
+- **Página 240 (`imagens/img_297.png`):**
+- **Página 241 (`imagens/img_298.png`):**
+- **Página 242 (`imagens/img_299.png`):**
+- **Página 244 (`imagens/img_301.png`):**
+- **Página 245 (`imagens/img_302.png`):**
+- **Página 246 (`imagens/img_303.png`):**
+- **Página 247 (`imagens/img_304.png`):**
+- **Página 248 (`imagens/img_305.png`):**
+- **Página 249 (`imagens/img_306.png`):**
+- **Página 250 (`imagens/img_307.png`):**
+- **Página 251 (`imagens/img_308.png`):**
+- **Página 252 (`imagens/img_309.png`):**
+- **Página 253 (`imagens/img_310.png`):**
+- **Página 255 (`imagens/img_312.png`):**
+- **Página 256 (`imagens/img_313.png`):**
+- **Página 258 (`imagens/img_315.png`):**
+- **Página 259 (`imagens/img_316.png`):**
+- **Página 260 (`imagens/img_317.png`):**
+- **Página 261 (`imagens/img_318.png`):**
+- **Página 262 (`imagens/img_319.png`):**
+- **Página 264 (`imagens/img_321.png`):**
+- **Página 265 (`imagens/img_322.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 266 (`imagens/img_323.png`):**
+- **Página 267 (`imagens/img_324.png`):**
+- **Página 268 (`imagens/img_325.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 269 (`imagens/img_326.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 270 (`imagens/img_327.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 271 (`imagens/img_328.png`):**
+  - `[MARCADO]` Tópico
+- **Página 272 (`imagens/img_329.png`):**
+- **Página 273 (`imagens/img_330.png`):**
+- **Página 277 (`imagens/img_334.png`):**
+- **Página 278 (`imagens/img_335.png`):**
+- **Página 279 (`imagens/img_336.png`):**
+- **Página 280 (`imagens/img_337.png`):**
+- **Página 281 (`imagens/img_338.png`):**
+- **Página 282 (`imagens/img_339.png`):**
+- **Página 283 (`imagens/img_340.png`):**
+- **Página 284 (`imagens/img_341.png`):**
+- **Página 285 (`imagens/img_342.png`):**
+- **Página 286 (`imagens/img_343.png`):**
+  - `[MARCADO]` ) Tópico 1
+- **Página 287 (`imagens/img_344.png`):**
+- **Página 288 (`imagens/img_345.png`):**
+- **Página 289 (`imagens/img_346.png`):**
+- **Página 290 (`imagens/img_347.png`):**
+- **Página 291 (`imagens/img_348.png`):**
+- **Página 292 (`imagens/img_349.png`):**
+- **Página 293 (`imagens/img_350.png`):**
+- **Página 294 (`imagens/img_351.png`):**
+- **Página 295 (`imagens/img_352.png`):**
+- **Página 296 (`imagens/img_353.png`):**
+- **Página 297 (`imagens/img_354.png`):**
+- **Página 298 (`imagens/img_355.png`):**
+- **Página 299 (`imagens/img_356.png`):**
+- **Página 300 (`imagens/img_357.png`):**
+- **Página 301 (`imagens/img_358.png`):**
+- **Página 302 (`imagens/img_359.png`):**
+- **Página 303 (`imagens/img_360.png`):**
+- **Página 304 (`imagens/img_361.png`):**
+- **Página 305 (`imagens/img_362.png`):**
+- **Página 306 (`imagens/img_363.png`):**
+- **Página 307 (`imagens/img_364.png`):**
+- **Página 308 (`imagens/img_365.png`):**
+- **Página 309 (`imagens/img_366.png`):**
+- **Página 310 (`imagens/img_367.png`):**
+- **Página 311 (`imagens/img_368.png`):**
+- **Página 312 (`imagens/img_369.png`):**
+- **Página 313 (`imagens/img_370.png`):**
+- **Página 314 (`imagens/img_371.png`):**
+- **Página 315 (`imagens/img_372.png`):**
+- **Página 316 (`imagens/img_373.png`):**
+- **Página 317 (`imagens/img_374.png`):**
+- **Página 318 (`imagens/img_375.png`):**
+- **Página 320 (`imagens/img_377.png`):**
+- **Página 321 (`imagens/img_378.png`):**
+- **Página 322 (`imagens/img_379.png`):**
+- **Página 323 (`imagens/img_380.png`):**
+- **Página 324 (`imagens/img_381.png`):**
+- **Página 325 (`imagens/img_382.png`):**
+- **Página 326 (`imagens/img_383.png`):**
+- **Página 328 (`imagens/img_385.png`):**
+- **Página 329 (`imagens/img_386.png`):**
+- **Página 330 (`imagens/img_387.png`):**
+- **Página 331 (`imagens/img_388.png`):**
+- **Página 332 (`imagens/img_389.png`):**
+- **Página 333 (`imagens/img_390.png`):**
+- **Página 334 (`imagens/img_391.png`):**
+- **Página 335 (`imagens/img_392.png`):**
+- **Página 336 (`imagens/img_393.png`):**
+- **Página 337 (`imagens/img_394.png`):**
+- **Página 338 (`imagens/img_395.png`):**
+- **Página 339 (`imagens/img_396.png`):**
+- **Página 340 (`imagens/img_397.png`):**
+- **Página 341 (`imagens/img_398.png`):**
+- **Página 343 (`imagens/img_400.png`):**
+- **Página 345 (`imagens/img_402.png`):**
+- **Página 346 (`imagens/img_403.png`):**
+- **Página 347 (`imagens/img_404.png`):**
+- **Página 348 (`imagens/img_405.png`):**
+- **Página 349 (`imagens/img_406.png`):**
+- **Página 350 (`imagens/img_407.png`):**
+- **Página 351 (`imagens/img_408.png`):**
+- **Página 352 (`imagens/img_409.png`):**
+- **Página 353 (`imagens/img_410.png`):**
+- **Página 354 (`imagens/img_411.png`):**
+- **Página 355 (`imagens/img_412.png`):**
+- **Página 356 (`imagens/img_413.png`):**
+- **Página 357 (`imagens/img_414.png`):**
+- **Página 358 (`imagens/img_415.png`):**
+- **Página 359 (`imagens/img_416.png`):**
+- **Página 360 (`imagens/img_417.png`):**
+- **Página 361 (`imagens/img_418.png`):**
+- **Página 362 (`imagens/img_419.png`):**
+- **Página 363 (`imagens/img_420.png`):**
+- **Página 364 (`imagens/img_421.png`):**
+- **Página 365 (`imagens/img_422.png`):**
+- **Página 366 (`imagens/img_423.png`):**
+- **Página 367 (`imagens/img_424.png`):**
+- **Página 368 (`imagens/img_425.png`):**
+- **Página 369 (`imagens/img_426.png`):**
+- **Página 370 (`imagens/img_427.png`):**
+- **Página 371 (`imagens/img_428.png`):**
+- **Página 372 (`imagens/img_429.png`):**
+- **Página 373 (`imagens/img_430.png`):**
+- **Página 374 (`imagens/img_431.png`):**
+- **Página 375 (`imagens/img_432.png`):**
+- **Página 376 (`imagens/img_433.png`):**
+- **Página 377 (`imagens/img_434.png`):**
+- **Página 378 (`imagens/img_435.png`):**
+- **Página 379 (`imagens/img_436.png`):**
+- **Página 380 (`imagens/img_437.png`):**
+- **Página 381 (`imagens/img_438.png`):**
+- **Página 382 (`imagens/img_439.png`):**
+- **Página 383 (`imagens/img_440.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 384 (`imagens/img_441.png`):**
+- **Página 385 (`imagens/img_442.png`):**
+- **Página 387 (`imagens/img_444.png`):**
+- **Página 388 (`imagens/img_445.png`):**
+- **Página 389 (`imagens/img_446.png`):**
+- **Página 390 (`imagens/img_447.png`):**
+- **Página 391 (`imagens/img_448.png`):**
+- **Página 392 (`imagens/img_449.png`):**
+- **Página 393 (`imagens/img_450.png`):**
+- **Página 395 (`imagens/img_452.png`):**
+- **Página 396 (`imagens/img_453.png`):**
+- **Página 397 (`imagens/img_454.png`):**
+- **Página 398 (`imagens/img_455.png`):**
+- **Página 399 (`imagens/img_456.png`):**
+- **Página 400 (`imagens/img_457.png`):**
+- **Página 401 (`imagens/img_458.png`):**
+- **Página 402 (`imagens/img_459.png`):**
+- **Página 403 (`imagens/img_460.png`):**
+- **Página 404 (`imagens/img_461.png`):**
+  - `[MARCADO]` er ção
+- **Página 405 (`imagens/img_462.png`):**
+- **Página 406 (`imagens/img_463.png`):**
+- **Página 408 (`imagens/img_465.png`):**
+- **Página 409 (`imagens/img_466.png`):**
+- **Página 410 (`imagens/img_467.png`):**
+- **Página 412 (`imagens/img_469.png`):**
+- **Página 413 (`imagens/img_470.png`):**
+- **Página 414 (`imagens/img_471.png`):**
+- **Página 415 (`imagens/img_472.png`):**
+- **Página 416 (`imagens/img_473.png`):**
+- **Página 417 (`imagens/img_474.png`):**
+- **Página 418 (`imagens/img_475.png`):**
+- **Página 419 (`imagens/img_476.png`):**
+- **Página 420 (`imagens/img_477.png`):**
+- **Página 421 (`imagens/img_478.png`):**
+- **Página 422 (`imagens/img_479.png`):**
+- **Página 423 (`imagens/img_480.png`):**
+- **Página 424 (`imagens/img_481.png`):**
+- **Página 425 (`imagens/img_482.png`):**
+- **Página 426 (`imagens/img_483.png`):**
+- **Página 427 (`imagens/img_484.png`):**
+- **Página 428 (`imagens/img_485.png`):**
+- **Página 429 (`imagens/img_486.png`):**
+- **Página 430 (`imagens/img_487.png`):**
+  - `[MARCADO]` ípico 1
+- **Página 431 (`imagens/img_488.png`):**
+- **Página 432 (`imagens/img_489.png`):**
+- **Página 433 (`imagens/img_490.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 434 (`imagens/img_491.png`):**
+- **Página 435 (`imagens/img_492.png`):**
+- **Página 436 (`imagens/img_493.png`):**
+- **Página 437 (`imagens/img_494.png`):**
+- **Página 438 (`imagens/img_495.png`):**
+- **Página 439 (`imagens/img_496.png`):**
+- **Página 440 (`imagens/img_497.png`):**
+- **Página 441 (`imagens/img_498.png`):**
+- **Página 442 (`imagens/img_499.png`):**
+- **Página 443 (`imagens/img_500.png`):**
+- **Página 444 (`imagens/img_501.png`):**
+- **Página 445 (`imagens/img_502.png`):**
+- **Página 446 (`imagens/img_503.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 447 (`imagens/img_504.png`):**
+- **Página 448 (`imagens/img_505.png`):**
+- **Página 449 (`imagens/img_506.png`):**
+  - `[MARCADO]` xame A)
+- **Página 451 (`imagens/img_508.png`):**
+- **Página 452 (`imagens/img_509.png`):**
+- **Página 453 (`imagens/img_510.png`):**
+- **Página 454 (`imagens/img_511.png`):**
+- **Página 455 (`imagens/img_512.png`):**
+- **Página 456 (`imagens/img_513.png`):**
+- **Página 457 (`imagens/img_514.png`):**
+- **Página 458 (`imagens/img_515.png`):**
+- **Página 459 (`imagens/img_516.png`):**
+- **Página 460 (`imagens/img_517.png`):**
+- **Página 461 (`imagens/img_518.png`):**
+- **Página 462 (`imagens/img_519.png`):**
+- **Página 463 (`imagens/img_520.png`):**
+- **Página 464 (`imagens/img_521.png`):**
+- **Página 465 (`imagens/img_522.png`):**
+- **Página 468 (`imagens/img_525.png`):**
+- **Página 469 (`imagens/img_526.png`):**
+- **Página 470 (`imagens/img_527.png`):**
+- **Página 471 (`imagens/img_528.png`):**
+- **Página 472 (`imagens/img_529.png`):**
+- **Página 473 (`imagens/img_530.png`):**
+- **Página 474 (`imagens/img_531.png`):**
+- **Página 475 (`imagens/img_532.png`):**
+- **Página 476 (`imagens/img_533.png`):**
+- **Página 477 (`imagens/img_534.png`):**
+- **Página 479 (`imagens/img_536.png`):**
+- **Página 480 (`imagens/img_537.png`):**
+- **Página 481 (`imagens/img_538.png`):**
+- **Página 482 (`imagens/img_539.png`):**
+  - `[MARCADO]` o nº 461 ( Tópico 1
+- **Página 483 (`imagens/img_540.png`):**
+- **Página 484 (`imagens/img_541.png`):**
+- **Página 487 (`imagens/img_544.png`):**
+
+*Total de páginas com destaque detectado neste arquivo: 448*
+
+---
+
+## Arquivo: MD-102-Questões-Estudo-de-Casos-16-11-2026-_363_-1.html
+
+- **Página 2 (`imagens/img_2.png`):**
+- **Página 3 (`imagens/img_3.png`):**
+  - `[MARCADO]` Marcar dispositivos sem politica de conformidade atribuída como © Não em conformidade )
+  - `[MARCADO]` Detecção aprimorada de jailbreak © ( Ativado
+- **Página 7 (`imagens/img_7.png`):**
+- **Página 8 (`imagens/img_8.png`):**
+  - `[MARCADO]` Marcar dispositivos sem politica de conformidade atribuida como © Não em conformidade )
+  - `[MARCADO]` (CT Rivado Detecção aprimorada de jailbreak
+- **Página 12 (`imagens/img_12.png`):**
+- **Página 13 (`imagens/img_13.png`):**
+  - `[MARCADO]` Marcar dispositivos sem politica de conformidade atribuida como © Não em conformidade )
+  - `[MARCADO]` (CT Rivado Detecção aprimorada de jailbreak
+- **Página 17 (`imagens/img_17.png`):**
+- **Página 18 (`imagens/img_18.png`):**
+  - `[MARCADO]` Marcar dispositivos sem politica de conformidade atribuida como © Não em conformidade )
+  - `[MARCADO]` (CT Rivado Detecção aprimorada de jailbreak
+- **Página 22 (`imagens/img_22.png`):**
+- **Página 25 (`imagens/img_25.png`):**
+- **Página 29 (`imagens/img_29.png`):**
+- **Página 33 (`imagens/img_33.png`):**
+- **Página 37 (`imagens/img_37.png`):**
+- **Página 41 (`imagens/img_41.png`):**
+- **Página 42 (`imagens/img_42.png`):**
+  - `[MARCADO]` Marcar dispositivos sem politica de conformidade atribuída como © Não em conformidade )
+  - `[MARCADO]` Detecção aprimorada de jailbreak © C Ativado Desativado )
+- **Página 44 (`imagens/img_44.png`):**
+  - `[MARCADO]` Ocultar solução iscussão OD
+- **Página 45 (`imagens/img_45.png`):**
+  - `[MARCADO]` Marcar dispositivos sem política de conformidade atribuída como © (O êmconoridado Não em conformidade )
+- **Página 46 (`imagens/img_46.png`):**
+  - `[MARCADO]` Detecção aprimorada de jailbreak © C Ativado
+- **Página 49 (`imagens/img_49.png`):**
+- **Página 50 (`imagens/img_50.png`):**
+  - `[MARCADO]` Marcar dispositivos sem política de conformidade atribuída como O Não emconformidade ) Detecção aprimorada de jailbreak © ( Ativado
+- **Página 53 (`imagens/img_53.png`):**
+  - `[MARCADO]` Marcar dispositivos sem política de conformidade atribuída como © (O mcontoridado Não em conformidade )
+- **Página 54 (`imagens/img_54.png`):**
+  - `[MARCADO]` Detecção aprimorada de jailbreak © C Ativado
+
+*Total de páginas com destaque detectado neste arquivo: 22*
+
+---
+
+## Arquivo: MD-102-Questões-SIM-NÂO-SIM-19-11-2026-_363_.html
+
+- **Página 4 (`imagens/img_846.png`):**
+- **Página 6 (`imagens/img_848.png`):**
+- **Página 11 (`imagens/img_853.png`):**
+- **Página 16 (`imagens/img_858.png`):**
+- **Página 18 (`imagens/img_860.png`):**
+  - `[MARCADO]` PONTO DE ACESSO Tópico 1
+- **Página 21 (`imagens/img_863.png`):**
+  - `[MARCADO]` jue: 94 (Topi HOTSPOT Tópico 1
+- **Página 24 (`imagens/img_866.png`):**
+- **Página 26 (`imagens/img_868.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 28 (`imagens/img_870.png`):**
+  - `[MARCADO]` Marcar dispositivos sem politica de conformidade Compatível atribuida como (D d
+  - `[MARCADO]` Detecção aprimorada de jailbreak O Ativado SE
+- **Página 30 (`imagens/img_872.png`):**
+- **Página 32 (`imagens/img_874.png`):**
+- **Página 34 (`imagens/img_876.png`):**
+- **Página 37 (`imagens/img_879.png`):**
+- **Página 39 (`imagens/img_881.png`):**
+  - `[MARCADO]` HOTSPOT
+- **Página 41 (`imagens/img_883.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 43 (`imagens/img_885.png`):**
+- **Página 45 (`imagens/img_887.png`):**
+- **Página 47 (`imagens/img_889.png`):**
+- **Página 49 (`imagens/img_891.png`):**
+  - `[MARCADO]` Detecção aprimorada de jailbreak —
+  - `[MARCADO]` para
+- **Página 52 (`imagens/img_894.png`):**
+- **Página 55 (`imagens/img_897.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 57 (`imagens/img_899.png`):**
+- **Página 59 (`imagens/img_901.png`):**
+- **Página 64 (`imagens/img_906.png`):**
+- **Página 66 (`imagens/img_908.png`):**
+- **Página 68 (`imagens/img_910.png`):**
+  - `[MARCADO]` Nenhum [Básico | Per sonalizad
+- **Página 70 (`imagens/img_912.png`):**
+  - `[MARCADO]` Tépico 1
+- **Página 72 (`imagens/img_914.png`):**
+- **Página 74 (`imagens/img_916.png`):**
+- **Página 76 (`imagens/img_918.png`):**
+- **Página 78 (`imagens/img_920.png`):**
+- **Página 80 (`imagens/img_922.png`):**
+  - `[MARCADO]` Tépico 1
+- **Página 82 (`imagens/img_924.png`):**
+- **Página 83 (`imagens/img_925.png`):**
+- **Página 85 (`imagens/img_927.png`):**
+- **Página 86 (`imagens/img_928.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 89 (`imagens/img_931.png`):**
+  - `[MARCADO]` Android Enterprise (perfil de trabalho Nome do fabricante aqui ele
+  - `[MARCADO]` Nome do fabricante aqui, ele
+  - `[MARCADO]` ios/iPados «o " Max Restrição não suportada
+  - `[MARCADO]` macos Ga :: Restrição não suportada Restrição não suportada
+  - `[MARCADO]` Windows (MOM) CD Restrição não suportada
+- **Página 92 (`imagens/img_934.png`):**
+- **Página 94 (`imagens/img_936.png`):**
+- **Página 96 (`imagens/img_938.png`):**
+  - `[MARCADO]` Tépico 1
+- **Página 98 (`imagens/img_940.png`):**
+- **Página 100 (`imagens/img_942.png`):**
+- **Página 102 (`imagens/img_944.png`):**
+- **Página 104 (`imagens/img_946.png`):**
+
+*Total de páginas com destaque detectado neste arquivo: 44*
+
+---
+
+## Arquivo: MD-102-Questões-com-Imagens-18-11-2026-_363_-1.html
+
+- **Página 2 (`imagens/img_547.png`):**
+- **Página 4 (`imagens/img_549.png`):**
+- **Página 6 (`imagens/img_551.png`):**
+- **Página 8 (`imagens/img_553.png`):**
+- **Página 10 (`imagens/img_555.png`):**
+- **Página 12 (`imagens/img_557.png`):**
+  - `[MARCADO]` Especificar Janela de Manutenção parao Aplicativo ( te @ Requerido
+- **Página 14 (`imagens/img_559.png`):**
+- **Página 16 (`imagens/img_561.png`):**
+- **Página 18 (`imagens/img_563.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 20 (`imagens/img_565.png`):**
+- **Página 22 (`imagens/img_567.png`):**
+- **Página 24 (`imagens/img_569.png`):**
+- **Página 26 (`imagens/img_571.png`):**
+- **Página 28 (`imagens/img_573.png`):**
+- **Página 30 (`imagens/img_575.png`):**
+- **Página 32 (`imagens/img_577.png`):**
+- **Página 34 (`imagens/img_579.png`):**
+- **Página 36 (`imagens/img_581.png`):**
+- **Página 38 (`imagens/img_583.png`):**
+- **Página 40 (`imagens/img_585.png`):**
+- **Página 42 (`imagens/img_587.png`):**
+  - `[MARCADO]` l
+- **Página 44 (`imagens/img_589.png`):**
+  - `[MARCADO]` Seleciona Modelo ED Sstresopencers
+  - `[MARCADO]` ES CE
+- **Página 46 (`imagens/img_591.png`):**
+- **Página 48 (`imagens/img_593.png`):**
+- **Página 50 (`imagens/img_595.png`):**
+  - `[MARCADO]` Tépico 1
+- **Página 52 (`imagens/img_597.png`):**
+- **Página 56 (`imagens/img_601.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 58 (`imagens/img_603.png`):**
+- **Página 60 (`imagens/img_605.png`):**
+  - `[MARCADO]` [== ES
+- **Página 61 (`imagens/img_606.png`):**
+  - `[MARCADO]` Ant er
+- **Página 62 (`imagens/img_607.png`):**
+  - `[MARCADO]` Você assinatura do Microsoft 365 E5 100 Windows 10 inscritos Microsoft Intune.
+- **Página 64 (`imagens/img_609.png`):**
+- **Página 68 (`imagens/img_613.png`):**
+- **Página 70 (`imagens/img_615.png`):**
+- **Página 74 (`imagens/img_619.png`):**
+- **Página 76 (`imagens/img_621.png`):**
+- **Página 78 (`imagens/img_623.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 80 (`imagens/img_625.png`):**
+- **Página 81 (`imagens/img_626.png`):**
+- **Página 82 (`imagens/img_627.png`):**
+- **Página 84 (`imagens/img_629.png`):**
+- **Página 86 (`imagens/img_631.png`):**
+- **Página 88 (`imagens/img_633.png`):**
+  - `[MARCADO]` Termos de Licença de Software da Microsoft. © Mostrar Ocultar |
+  - `[MARCADO]` Configurações de privacidade (©) Mostrar |
+  - `[MARCADO]` o de conta © ( Mostrar Ocultar Ocultar opções de alterag
+  - `[MARCADO]` Tipo de conta de usuário O ( Administrador
+  - `[MARCADO]` Permitir implantação pré-provisionada O (CRS av
+  - `[MARCADO]` Configurar teclado automaticamente © | Não CTT TO
+  - `[MARCADO]` Aplicar modelo de nome do dispositivo © Co wo Jf Sim )
+- **Página 90 (`imagens/img_635.png`):**
+- **Página 91 (`imagens/img_636.png`):**
+- **Página 92 (`imagens/img_637.png`):**
+- **Página 93 (`imagens/img_638.png`):**
+- **Página 94 (`imagens/img_639.png`):**
+- **Página 95 (`imagens/img_640.png`):**
+- **Página 96 (`imagens/img_641.png`):**
+- **Página 98 (`imagens/img_643.png`):**
+- **Página 100 (`imagens/img_645.png`):**
+- **Página 104 (`imagens/img_649.png`):**
+- **Página 106 (`imagens/img_651.png`):**
+- **Página 108 (`imagens/img_653.png`):**
+  - `[MARCADO]` jestão nº 193 (
+- **Página 109 (`imagens/img_654.png`):**
+- **Página 110 (`imagens/img_655.png`):**
+- **Página 113 (`imagens/img_658.png`):**
+- **Página 115 (`imagens/img_660.png`):**
+- **Página 117 (`imagens/img_662.png`):**
+- **Página 119 (`imagens/img_664.png`):**
+- **Página 121 (`imagens/img_666.png`):**
+  - `[MARCADO]` Proteçãodedados
+  - `[MARCADO]` — EEE
+- **Página 123 (`imagens/img_668.png`):**
+- **Página 124 (`imagens/img_669.png`):**
+- **Página 125 (`imagens/img_670.png`):**
+- **Página 127 (`imagens/img_672.png`):**
+- **Página 129 (`imagens/img_674.png`):**
+- **Página 131 (`imagens/img_676.png`):**
+- **Página 133 (`imagens/img_678.png`):**
+- **Página 135 (`imagens/img_680.png`):**
+- **Página 136 (`imagens/img_681.png`):**
+- **Página 137 (`imagens/img_682.png`):**
+- **Página 139 (`imagens/img_684.png`):**
+- **Página 140 (`imagens/img_685.png`):**
+- **Página 141 (`imagens/img_686.png`):**
+- **Página 145 (`imagens/img_690.png`):**
+  - `[MARCADO]` Tépico 1
+- **Página 147 (`imagens/img_692.png`):**
+  - `[MARCADO]` nº 231 (
+- **Página 148 (`imagens/img_693.png`):**
+- **Página 149 (`imagens/img_694.png`):**
+- **Página 151 (`imagens/img_696.png`):**
+  - `[MARCADO]` para
+- **Página 153 (`imagens/img_698.png`):**
+  - `[MARCADO]` Uso estendido dachave * G Exportar
+- **Página 155 (`imagens/img_700.png`):**
+- **Página 157 (`imagens/img_702.png`):**
+- **Página 159 (`imagens/img_704.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 161 (`imagens/img_706.png`):**
+- **Página 163 (`imagens/img_708.png`):**
+- **Página 165 (`imagens/img_710.png`):**
+- **Página 167 (`imagens/img_712.png`):**
+- **Página 169 (`imagens/img_714.png`):**
+  - `[MARCADO]` Tépico 1
+- **Página 171 (`imagens/img_716.png`):**
+- **Página 173 (`imagens/img_718.png`):**
+- **Página 175 (`imagens/img_720.png`):**
+- **Página 177 (`imagens/img_722.png`):**
+  - `[MARCADO]` Android Enterprise (perfil de trabalho) Bequest Nome do fabricante aqui
+  - `[MARCADO]` Administrador de GL = ) dispositvo Android [ Nome do fabricante aqui
+  - `[MARCADO]` ios/iPados Gm = J Restrição não suportada
+- **Página 178 (`imagens/img_723.png`):**
+  - `[MARCADO]` [intervale minimo/máximo permitido: Android Enterprise (perfil de Permitir RES Permitir RES Nome do fabricante aqui trabalho) fm Máx Es
+  - `[MARCADO]` tere minnainaiana perms: Boquene Nome do fabricante aqui [enesatoiamss Administrador de | 0 dispositivo android
+  - `[MARCADO]` eee SRA GL) Ta Restrição não suportada FE
+- **Página 179 (`imagens/img_724.png`):**
+- **Página 180 (`imagens/img_725.png`):**
+- **Página 181 (`imagens/img_726.png`):**
+- **Página 182 (`imagens/img_727.png`):**
+- **Página 183 (`imagens/img_728.png`):**
+- **Página 185 (`imagens/img_730.png`):**
+- **Página 186 (`imagens/img_731.png`):**
+- **Página 187 (`imagens/img_732.png`):**
+- **Página 188 (`imagens/img_733.png`):**
+- **Página 189 (`imagens/img_734.png`):**
+- **Página 191 (`imagens/img_736.png`):**
+  - `[MARCADO]` Tópico 1
+- **Página 193 (`imagens/img_738.png`):**
+- **Página 197 (`imagens/img_742.png`):**
+- **Página 199 (`imagens/img_744.png`):**
+- **Página 201 (`imagens/img_746.png`):**
+- **Página 203 (`imagens/img_748.png`):**
+- **Página 205 (`imagens/img_750.png`):**
+- **Página 207 (`imagens/img_752.png`):**
+- **Página 211 (`imagens/img_756.png`):**
+- **Página 215 (`imagens/img_760.png`):**
+- **Página 217 (`imagens/img_762.png`):**
+- **Página 219 (`imagens/img_764.png`):**
+- **Página 221 (`imagens/img_766.png`):**
+- **Página 223 (`imagens/img_768.png`):**
+- **Página 225 (`imagens/img_770.png`):**
+- **Página 227 (`imagens/img_772.png`):**
+- **Página 229 (`imagens/img_774.png`):**
+- **Página 231 (`imagens/img_776.png`):**
+- **Página 233 (`imagens/img_778.png`):**
+- **Página 235 (`imagens/img_780.png`):**
+- **Página 237 (`imagens/img_782.png`):**
+- **Página 239 (`imagens/img_784.png`):**
+- **Página 241 (`imagens/img_786.png`):**
+- **Página 243 (`imagens/img_788.png`):**
+- **Página 245 (`imagens/img_790.png`):**
+- **Página 247 (`imagens/img_792.png`):**
+- **Página 249 (`imagens/img_794.png`):**
+- **Página 251 (`imagens/img_796.png`):**
+- **Página 253 (`imagens/img_798.png`):**
+- **Página 255 (`imagens/img_800.png`):**
+- **Página 259 (`imagens/img_804.png`):**
+- **Página 261 (`imagens/img_806.png`):**
+- **Página 263 (`imagens/img_808.png`):**
+- **Página 265 (`imagens/img_810.png`):**
+- **Página 267 (`imagens/img_812.png`):**
+  - `[MARCADO]` Questao
+- **Página 269 (`imagens/img_814.png`):**
+- **Página 271 (`imagens/img_816.png`):**
+- **Página 273 (`imagens/img_818.png`):**
+- **Página 275 (`imagens/img_820.png`):**
+- **Página 277 (`imagens/img_822.png`):**
+- **Página 279 (`imagens/img_824.png`):**
+- **Página 281 (`imagens/img_826.png`):**
+- **Página 283 (`imagens/img_828.png`):**
+- **Página 287 (`imagens/img_832.png`):**
+- **Página 289 (`imagens/img_834.png`):**
+- **Página 291 (`imagens/img_836.png`):**
+- **Página 293 (`imagens/img_838.png`):**
+- **Página 295 (`imagens/img_840.png`):**
+
+*Total de páginas com destaque detectado neste arquivo: 152*
+
+---
+
