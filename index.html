@@ -5170,6 +5170,319 @@ const MD102_QUESTIONS = [
     }
   ],
   "explanation": "O gabarito destaca reports/exportJobs, filtro ChromeOSDeviceStatus eq ACTIVE e método POST."
+},
+{
+  "id": "MD102-Q6",
+  "domain": 1,
+  "type": "ARRASTAR E SOLTAR",
+  "question": "Você possui Microsoft 365 E5 e precisa criar uma instalação personalizada dos Aplicativos do Microsoft 365 para empresas. Quais quatro ações executar em sequência?",
+  "parts": [
+    {
+      "label": "Etapa 1:",
+      "options": [
+        "Execute setup.exe com a opção /packager",
+        "Baixe a Ferramenta de Implantação do Office (ODT) e execute o arquivo autoextraível (.exe)",
+        "Edite o arquivo de configuração XML",
+        "Execute setup.exe com a opção /download",
+        "Execute setup.exe com a opção /configure"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Etapa 2:",
+      "options": [
+        "Execute setup.exe com a opção /packager",
+        "Baixe a Ferramenta de Implantação do Office (ODT) e execute o arquivo autoextraível (.exe)",
+        "Edite o arquivo de configuração XML",
+        "Execute setup.exe com a opção /download",
+        "Execute setup.exe com a opção /configure"
+      ],
+      "correct": 2
+    },
+    {
+      "label": "Etapa 3:",
+      "options": [
+        "Execute setup.exe com a opção /packager",
+        "Baixe a Ferramenta de Implantação do Office (ODT) e execute o arquivo autoextraível (.exe)",
+        "Edite o arquivo de configuração XML",
+        "Execute setup.exe com a opção /download",
+        "Execute setup.exe com a opção /configure"
+      ],
+      "correct": 3
+    },
+    {
+      "label": "Etapa 4:",
+      "options": [
+        "Execute setup.exe com a opção /packager",
+        "Baixe a Ferramenta de Implantação do Office (ODT) e execute o arquivo autoextraível (.exe)",
+        "Edite o arquivo de configuração XML",
+        "Execute setup.exe com a opção /download",
+        "Execute setup.exe com a opção /configure"
+      ],
+      "correct": 4
+    }
+  ],
+  "explanation": "A sequência confirmada é baixar/extrair o ODT, editar o XML, executar /download e depois /configure."
+},
+{
+  "id": "MD102-Q44",
+  "domain": 1,
+  "type": "LISTA SUSPENSA",
+  "question": "Você cria um perfil de implantação do Windows Autopilot para Windows 10 com as configurações exibidas. O que os usuários podem alterar e configurar durante a implantação?",
+  "parts": [
+    {
+      "label": "Usuários que implantam um dispositivo usando o Profile1:",
+      "options": [
+        "São impedidos de modificar quaisquer configurações da área de trabalho",
+        "Podem modificar as configurações da área de trabalho para todos os usuários do dispositivo",
+        "Podem modificar as configurações da área de trabalho somente para si mesmos"
+      ],
+      "correct": 2
+    },
+    {
+      "label": "Os usuários podem configurar durante a implantação:",
+      "options": [
+        "Nome do computador",
+        "Configurações da Cortana",
+        "Layout do teclado"
+      ],
+      "correct": 1
+    }
+  ],
+  "explanation": "As seleções destacadas são modificar as configurações somente para si mesmos e Configurações da Cortana."
+},
+{
+  "id": "MD102-Q50",
+  "domain": 1,
+  "type": "LISTA SUSPENSA",
+  "question": "Você possui três dispositivos Windows 10 Pro de 64 ou 32 bits, com diferentes estados de ingresso no Azure AD e aplicativos LOB instalados. Quais dispositivos podem ser atualizados para Windows 11 Pro mantendo as configurações e aplicativos do usuário?",
+  "parts": [
+    {
+      "label": "Windows Autopilot:",
+      "options": [
+        "Nenhum dos dispositivos",
+        "Somente o Dispositivo 1",
+        "Somente os Dispositivos 1 e 3",
+        "Dispositivo 1, Dispositivo 2 e Dispositivo 3"
+      ],
+      "correct": 0
+    },
+    {
+      "label": "Atualização in-loco:",
+      "options": [
+        "Nenhum dos dispositivos",
+        "Somente o Dispositivo 1",
+        "Somente os Dispositivos 1 e 3",
+        "Dispositivo 1, Dispositivo 2 e Dispositivo 3"
+      ],
+      "correct": 2
+    }
+  ],
+  "explanation": "O gabarito seleciona nenhum dispositivo para Windows Autopilot e os Dispositivos 1 e 3 para atualização in-loco."
+},
+{
+  "id": "MD102-Q55",
+  "domain": 1,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa recomendar métodos de implantação para novos dispositivos Windows 11. Marketing deve ingressar somente no domínio AD DS e receber aplicativos complexos antes da entrega; Vendas deve ingressar no Azure AD e receber os dispositivos diretamente do fabricante. Qual método usar?",
+  "parts": [
+    {
+      "label": "Vendas:",
+      "options": [
+        "Gerenciador de Configuração",
+        "Windows Autopilot com registro automático",
+        "Windows Autopilot com registro manual",
+        "Windows Autopilot com registro OEM"
+      ],
+      "correct": 3
+    },
+    {
+      "label": "Marketing:",
+      "options": [
+        "Gerenciador de Configuração",
+        "Windows Autopilot com registro automático",
+        "Windows Autopilot com registro manual",
+        "Windows Autopilot com registro OEM"
+      ],
+      "correct": 0
+    }
+  ],
+  "explanation": "O gabarito seleciona Windows Autopilot com registro OEM para Vendas e Gerenciador de Configuração para Marketing."
+},
+{
+  "id": "MD102-Q109",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa adicionar User1 ao grupo Administradores local de um dispositivo Windows 11 associado ao locatário contoso.com. Como completar o comando?",
+  "parts": [
+    {
+      "label": "Comando:",
+      "options": [
+        "net accounts",
+        "net localgroup",
+        "net user"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Prefixo de identidade:",
+      "options": [
+        "AzureAD",
+        "CONTOSO",
+        "UPN"
+      ],
+      "correct": 0
+    }
+  ],
+  "explanation": "O gabarito seleciona net localgroup e o prefixo AzureAD para o usuário."
+},
+{
+  "id": "MD102-Q203",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa habilitar autenticação sem senha. Pesquisa não pode usar dispositivos móveis e deve autenticar-se em dispositivos Linux não gerenciados; Vendas deve autenticar-se usando telefones celulares. Qual método usar?",
+  "parts": [
+    {
+      "label": "Vendas:",
+      "options": [
+        "Chaves de segurança FIDO2",
+        "Microsoft Authenticator",
+        "Senha de Acesso Temporário",
+        "Windows Hello para Empresas"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Pesquisa:",
+      "options": [
+        "Chaves de segurança FIDO2",
+        "Microsoft Authenticator",
+        "Senha de Acesso Temporário",
+        "Windows Hello para Empresas"
+      ],
+      "correct": 0
+    }
+  ],
+  "explanation": "O gabarito seleciona Microsoft Authenticator para Vendas e chaves de segurança FIDO2 para Pesquisa."
+},
+{
+  "id": "MD102-Q322",
+  "domain": 2,
+  "type": "ARRASTAR E SOLTAR",
+  "question": "Você planeja inscrever dispositivos no Intune. Precisa permitir somente dispositivos com um IMEI específico e suportar a inscrição e o gerenciamento de até 1.000 dispositivos. Qual configuração usar para cada requisito?",
+  "parts": [
+    {
+      "label": "Permitir apenas dispositivos com IMEI específico:",
+      "options": [
+        "Validação de CNAME",
+        "Identificadores de dispositivos corporativos",
+        "Gerenciadores de inscrição de dispositivos",
+        "Restrição de limite de dispositivos",
+        "Restrição de plataforma de dispositivos"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Suportar inscrição e gerenciamento de até 1.000 dispositivos:",
+      "options": [
+        "Validação de CNAME",
+        "Identificadores de dispositivos corporativos",
+        "Gerenciadores de inscrição de dispositivos",
+        "Restrição de limite de dispositivos",
+        "Restrição de plataforma de dispositivos"
+      ],
+      "correct": 2
+    }
+  ],
+  "explanation": "As linhas de ligação do gabarito associam Identificadores de dispositivos corporativos ao IMEI e Gerenciadores de inscrição de dispositivos ao limite de 1.000."
+},
+{
+  "id": "MD102-Q343",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Em um locatário Microsoft Entra, você possui dispositivos Windows 11, Android, iOS e iPadOS. Quais podem ser ingressados e quais podem ser registrados no Microsoft Entra?",
+  "parts": [
+    {
+      "label": "Microsoft Entra conectado:",
+      "options": [
+        "Somente o Dispositivo 1",
+        "Somente os Dispositivos 1 e 2",
+        "Somente os Dispositivos 1 e 3",
+        "Somente os Dispositivos 1, 2 e 3",
+        "Dispositivos 1, 2, 3 e 4"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Microsoft Entra registrado:",
+      "options": [
+        "Somente o Dispositivo 1",
+        "Somente os Dispositivos 1 e 2",
+        "Somente os Dispositivos 1 e 3",
+        "Somente os Dispositivos 1, 2 e 3",
+        "Dispositivos 1, 2, 3 e 4"
+      ],
+      "correct": 4
+    }
+  ],
+  "explanation": "As seleções destacadas no gabarito são Dispositivos 1 e 2 para conectado e todos os quatro para registrado."
+},
+{
+  "id": "MD102-Q368",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa usar Microsoft Graph PowerShell para atribuir uma licença Microsoft 365 E5 a user1@contoso.com. Quais cmdlets devem ser usados?",
+  "parts": [
+    {
+      "label": "Para obter o SKU da assinatura:",
+      "options": [
+        "Get-MgSubscribedSku",
+        "Get-MgSubscription",
+        "Get-MgUserLicenseDetail",
+        "Get-MgUserLicenseDetailCount"
+      ],
+      "correct": 0
+    },
+    {
+      "label": "Para atribuir a licença:",
+      "options": [
+        "Set-MgUserLicense",
+        "Update-MgSubscriberSku",
+        "Update-MgSubscription"
+      ],
+      "correct": 0
+    }
+  ],
+  "explanation": "O gabarito seleciona Get-MgSubscribedSku e Set-MgUserLicense."
+},
+{
+  "id": "MD102-Q426",
+  "domain": 3,
+  "type": "LISTA SUSPENSA",
+  "question": "Você usa Microsoft Intune Enterprise App Management e precisa implantar a atualização de catálogo 4.3 do App1, garantindo instalação automática em todos os dispositivos do grupo, independentemente do usuário conectado. Como configurar?",
+  "parts": [
+    {
+      "label": "Atualizar App1 por:",
+      "options": [
+        "Adicionando um novo aplicativo do Windows",
+        "Excluindo o aplicativo existente",
+        "Solicitando um novo aplicativo de catálogo",
+        "Substituindo o aplicativo"
+      ],
+      "correct": 3
+    },
+    {
+      "label": "Definir o tipo de atribuição do Grupo1 para:",
+      "options": [
+        "Disponível para dispositivos registrados",
+        "Disponível com ou sem registro",
+        "Obrigatório",
+        "Desinstalar"
+      ],
+      "correct": 2
+    }
+  ],
+  "explanation": "O gabarito seleciona Substituindo o aplicativo e atribuição Obrigatório."
 }
 ];
 const BANKS = { "AB-900": AB900_QUESTIONS, "MD-102": MD102_QUESTIONS };
