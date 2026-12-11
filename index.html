@@ -3936,6 +3936,657 @@ const MD102_QUESTIONS = [
 {"label":"Dispositivo 3 — Android Enterprise","options":["Exigir BitLocker","Impedir que dispositivos com jailbreak tenham acesso corporativo","Impedir que dispositivos com root tenham acesso corporativo","Exigir que a Inicialização Segura esteja ativada no dispositivo"],"correct":2}
 ],
 "explanation":"Gabarito identificado na página de respostas do OCR: Inicialização Segura para Windows, bloqueio de dispositivos com jailbreak para iOS e bloqueio de dispositivos com root para Android."
+},
+{
+  "id": "MD102-Q5",
+  "domain": 3,
+  "type": "LISTA SUSPENSA",
+  "question": "Você possui uma política de proteção de aplicativo iOS no Intune. Após 30 minutos de inatividade e após inserir o PIN incorreto cinco vezes, quais ações serão exigidas?",
+  "parts": [
+    {
+      "label": "Após 30 minutos de inatividade, o usuário será solicitado a inserir:",
+      "options": [
+        "Somente credenciais da conta",
+        "Somente PIN",
+        "PIN e credenciais da conta"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Ao inserir o PIN errado cinco vezes:",
+      "options": [
+        "Bloquear acesso",
+        "Redefinir o PIN do aplicativo",
+        "Redefinir o PIN do dispositivo"
+      ],
+      "correct": 2
+    }
+  ],
+  "explanation": "As opções selecionadas no gabarito são somente PIN e redefinição do PIN do dispositivo."
+},
+{
+  "id": "MD102-Q28",
+  "domain": 3,
+  "type": "LISTA SUSPENSA",
+  "question": "Você configura um dispositivo Windows 10 ou posterior no modo quiosque com o Microsoft Edge em navegação pública. Quais restrições e comportamento do Edge se aplicam?",
+  "parts": [
+    {
+      "label": "Os usuários:",
+      "options": [
+        "Podem acessar qualquer URL",
+        "Não podem visualizar a barra de endereços no Microsoft Edge",
+        "Só podem acessar URLs que incluem contoso.com",
+        "Só podem acessar URLs que começam com https://contoso.com"
+      ],
+      "correct": 0
+    },
+    {
+      "label": "Os dispositivos podem ter:",
+      "options": [
+        "Uma única instância do Microsoft Edge com uma única guia",
+        "Uma única instância do Microsoft Edge com várias guias",
+        "Várias instâncias do Microsoft Edge com várias guias",
+        "Várias instâncias do Microsoft Edge, cada uma com uma única guia"
+      ],
+      "correct": 1
+    }
+  ],
+  "explanation": "As duas seleções correspondem às opções destacadas na imagem de resposta."
+},
+{
+  "id": "MD102-Q29",
+  "domain": 1,
+  "type": "LISTA SUSPENSA",
+  "question": "Você tem 100 dispositivos Windows 10 inscritos no Intune e precisa permitir atualizações do Windows pela internet e por outros computadores da rede local. O que configurar?",
+  "parts": [
+    {
+      "label": "Configuração de Otimização de Entrega:",
+      "options": [
+        "Tipo de otimização de largura de banda",
+        "Modo de download",
+        "Cache de pares VPN"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Objeto do Intune:",
+      "options": [
+        "Um perfil de configuração",
+        "Políticas de configuração de aplicativos",
+        "Atualizações de qualidade do Windows 10 e posteriores",
+        "Anéis de atualização do Windows 10 e posteriores"
+      ],
+      "correct": 0
+    }
+  ],
+  "explanation": "O gabarito seleciona Modo de download e um perfil de configuração."
+},
+{
+  "id": "MD102-Q41",
+  "domain": 2,
+  "type": "HOTSPOT",
+  "question": "Em um locatário Azure AD, você possui dispositivos Windows 11, Windows 10, iOS e Ubuntu Linux. Quais dispositivos podem ser ingressados no Azure AD e quais podem ser registrados em contoso.com?",
+  "parts": [
+    {
+      "label": "Ingressado no Azure AD:",
+      "options": [
+        "Somente o Dispositivo 1",
+        "Somente os Dispositivos 1 e 2",
+        "Somente os Dispositivos 1 e 3",
+        "Somente os Dispositivos 1, 2 e 3",
+        "Dispositivo 1, Dispositivo 2, Dispositivo 3 e Dispositivo 4"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Registrado em contoso.com:",
+      "options": [
+        "Somente os Dispositivos 1 e 2",
+        "Somente os Dispositivos 2 e 3",
+        "Somente os Dispositivos 3 e 4",
+        "Somente os Dispositivos 2, 3 e 4",
+        "Dispositivo 1, Dispositivo 2, Dispositivo 3 e Dispositivo 4"
+      ],
+      "correct": 4
+    }
+  ],
+  "explanation": "Respostas transcritas das seleções destacadas no gabarito da questão."
+},
+{
+  "id": "MD102-Q46",
+  "domain": 1,
+  "type": "ARRASTAR E SOLTAR",
+  "question": "Ao iniciar computadores pela imagem LiteTouchPE x64.iso e conectar ao MDT1, a tela de boas-vindas é exibida. Quais três ações devem ser executadas em sequência para impedir que ela apareça?",
+  "parts": [
+    {
+      "label": "Etapa 1:",
+      "options": [
+        "Modificar a sequência de tarefas",
+        "Substituir a imagem ISO",
+        "Modificar o arquivo CustomSettings.ini",
+        "Modificar o arquivo Bootstrap.ini",
+        "Atualizar o compartilhamento de implantação"
+      ],
+      "correct": 3
+    },
+    {
+      "label": "Etapa 2:",
+      "options": [
+        "Modificar a sequência de tarefas",
+        "Substituir a imagem ISO",
+        "Modificar o arquivo CustomSettings.ini",
+        "Modificar o arquivo Bootstrap.ini",
+        "Atualizar o compartilhamento de implantação"
+      ],
+      "correct": 2
+    },
+    {
+      "label": "Etapa 3:",
+      "options": [
+        "Modificar a sequência de tarefas",
+        "Substituir a imagem ISO",
+        "Modificar o arquivo CustomSettings.ini",
+        "Modificar o arquivo Bootstrap.ini",
+        "Atualizar o compartilhamento de implantação"
+      ],
+      "correct": 4
+    }
+  ],
+  "explanation": "A ordem confirmada é modificar Bootstrap.ini, modificar CustomSettings.ini e atualizar o compartilhamento de implantação."
+},
+{
+  "id": "MD102-Q78",
+  "domain": 1,
+  "type": "ARRASTAR E SOLTAR",
+  "question": "Você precisa reutilizar um computador Windows 10 com Windows Autopilot para um novo usuário. Quais três ações devem ser executadas em sequência?",
+  "parts": [
+    {
+      "label": "Etapa 1:",
+      "options": [
+        "Carregar o arquivo usando o Microsoft Intune",
+        "Gerar um arquivo CSV contendo as informações do computador",
+        "Reiniciar o computador",
+        "Gerar um arquivo JSON contendo as informações do computador",
+        "Carregar o arquivo executando azcopy.exe"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Etapa 2:",
+      "options": [
+        "Carregar o arquivo usando o Microsoft Intune",
+        "Gerar um arquivo CSV contendo as informações do computador",
+        "Reiniciar o computador",
+        "Gerar um arquivo JSON contendo as informações do computador",
+        "Carregar o arquivo executando azcopy.exe"
+      ],
+      "correct": 0
+    },
+    {
+      "label": "Etapa 3:",
+      "options": [
+        "Carregar o arquivo usando o Microsoft Intune",
+        "Gerar um arquivo CSV contendo as informações do computador",
+        "Reiniciar o computador",
+        "Gerar um arquivo JSON contendo as informações do computador",
+        "Carregar o arquivo executando azcopy.exe"
+      ],
+      "correct": 2
+    }
+  ],
+  "explanation": "Gerar o CSV, carregá-lo no Intune e reiniciar o computador."
+},
+{
+  "id": "MD102-Q86",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você tem 1.000 computadores Windows 10 em um domínio do Active Directory e precisa capturar logs de eventos e enviá-los ao Azure. O que deve provisionar e executar nos computadores?",
+  "parts": [
+    {
+      "label": "Serviço do Azure a ser provisionado:",
+      "options": [
+        "Uma conta de Armazenamento do Azure",
+        "Azure Cosmos DB",
+        "Banco de Dados SQL do Azure",
+        "Log Analytics"
+      ],
+      "correct": 3
+    },
+    {
+      "label": "Ação a ser executada nos computadores:",
+      "options": [
+        "Criar uma assinatura iniciada pelo coletor",
+        "Instalar o Agente do Azure Monitor",
+        "Inscrever-se no Microsoft Intune",
+        "Registrar-se no Azure AD"
+      ],
+      "correct": 1
+    }
+  ],
+  "explanation": "O gabarito seleciona Log Analytics e a instalação do Agente do Azure Monitor."
+},
+{
+  "id": "MD102-Q165",
+  "domain": 1,
+  "type": "ARRASTAR E SOLTAR",
+  "question": "Você instala o MDT em um servidor e possui uma imagem personalizada do Windows 11 para implantar em 100 dispositivos. Quais três ações devem ser executadas em sequência?",
+  "parts": [
+    {
+      "label": "Etapa 1:",
+      "options": [
+        "Criar um compartilhamento de implantação",
+        "Instalar os Serviços de Implantação do Windows (WDS)",
+        "Habilitar multicast",
+        "Adicionar a imagem do Windows 11",
+        "Criar uma sequência de tarefas"
+      ],
+      "correct": 0
+    },
+    {
+      "label": "Etapa 2:",
+      "options": [
+        "Criar um compartilhamento de implantação",
+        "Instalar os Serviços de Implantação do Windows (WDS)",
+        "Habilitar multicast",
+        "Adicionar a imagem do Windows 11",
+        "Criar uma sequência de tarefas"
+      ],
+      "correct": 3
+    },
+    {
+      "label": "Etapa 3:",
+      "options": [
+        "Criar um compartilhamento de implantação",
+        "Instalar os Serviços de Implantação do Windows (WDS)",
+        "Habilitar multicast",
+        "Adicionar a imagem do Windows 11",
+        "Criar uma sequência de tarefas"
+      ],
+      "correct": 4
+    }
+  ],
+  "explanation": "Criar o compartilhamento de implantação, adicionar a imagem do Windows 11 e criar a sequência de tarefas."
+},
+{
+  "id": "MD102-Q211",
+  "domain": 3,
+  "type": "ARRASTAR E SOLTAR",
+  "question": "Você usa o Microsoft Defender para Endpoint e precisa integrar dispositivos macOS e um servidor Linux. Qual ferramenta deve ser usada para cada tipo?",
+  "parts": [
+    {
+      "label": "macOS:",
+      "options": [
+        "Política de Grupo",
+        "Microsoft Intune",
+        "Scripts de Infraestrutura de Desktop Virtual (VDI)",
+        "Ansible"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Servidor Linux:",
+      "options": [
+        "Política de Grupo",
+        "Microsoft Intune",
+        "Scripts de Infraestrutura de Desktop Virtual (VDI)",
+        "Ansible"
+      ],
+      "correct": 3
+    }
+  ],
+  "explanation": "O gabarito indica Microsoft Intune para macOS e Ansible para o servidor Linux."
+},
+{
+  "id": "MD102-Q221",
+  "domain": 3,
+  "type": "ARRASTAR E SOLTAR",
+  "question": "Você precisa configurar o Microsoft Edge em dispositivos Windows 10, Android Enterprise e iOS/iPadOS. Qual recurso do Intune deve ser usado em cada dispositivo?",
+  "parts": [
+    {
+      "label": "Dispositivo 1 (Windows 10):",
+      "options": [
+        "Política de configuração de aplicativos",
+        "Perfil de configuração do dispositivo",
+        "Política de segurança de endpoint"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Dispositivo 2 (Android Enterprise):",
+      "options": [
+        "Política de configuração de aplicativos",
+        "Perfil de configuração do dispositivo",
+        "Política de segurança de endpoint"
+      ],
+      "correct": 0
+    },
+    {
+      "label": "Dispositivo 3 (iOS/iPadOS):",
+      "options": [
+        "Política de configuração de aplicativos",
+        "Perfil de configuração do dispositivo",
+        "Política de segurança de endpoint"
+      ],
+      "correct": 0
+    }
+  ],
+  "explanation": "O gabarito associa perfil de configuração de dispositivo ao Windows e política de configuração de aplicativo aos dispositivos Android e iOS."
+},
+{
+  "id": "MD102-Q225",
+  "domain": 1,
+  "type": "LISTA SUSPENSA",
+  "question": "Sua empresa possui Microsoft 365, Active Directory, Intune, KMS, WDS e Azure AD Premium. Para ingressar automaticamente 100 novos computadores Windows no Azure AD usando Windows Autopilot, o que deve usar?",
+  "parts": [
+    {
+      "label": "Ferramenta de gerenciamento:",
+      "options": [
+        "Central de administração do Microsoft Entra",
+        "Central de administração do Microsoft Intune",
+        "Console da Ferramenta de Gerenciamento de Ativação de Volume",
+        "Console dos Serviços de Implantação do Windows"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Informações necessárias de cada computador:",
+      "options": [
+        "Número de série do dispositivo e hash de hardware",
+        "Endereço MAC e nome do computador",
+        "Chave de licença de volume e nome do computador"
+      ],
+      "correct": 0
+    }
+  ],
+  "explanation": "O gabarito indica a Central de administração do Intune e o número de série junto ao hash de hardware."
+},
+{
+  "id": "MD102-Q236",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa criar uma política de conformidade para exigir Inicialização Segura e uma pontuação de risco igual ou inferior à pontuação de risco da máquina. Quais duas configurações de conformidade deve usar?",
+  "parts": [
+    {
+      "label": "Exigir Inicialização Segura:",
+      "options": [
+        "Conformidade personalizada",
+        "Integridade do dispositivo",
+        "Propriedades do dispositivo",
+        "Conformidade do Configuration Manager",
+        "Segurança do sistema",
+        "Microsoft Defender para Endpoint"
+      ],
+      "correct": 4
+    },
+    {
+      "label": "Exigir pontuação de risco igual ou inferior à pontuação da máquina:",
+      "options": [
+        "Conformidade personalizada",
+        "Integridade do dispositivo",
+        "Propriedades do dispositivo",
+        "Conformidade do Configuration Manager",
+        "Segurança do sistema",
+        "Microsoft Defender para Endpoint"
+      ],
+      "correct": 1
+    }
+  ],
+  "explanation": "As seleções destacadas são Segurança do sistema e Integridade do dispositivo."
+},
+{
+  "id": "MD102-Q240",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você inscreve um dispositivo Windows 10 e um dispositivo iOS no Intune. Com que frequência as verificações de política de conformidade serão executadas após a inscrição?",
+  "parts": [
+    {
+      "label": "Dispositivo 1 (Windows 10):",
+      "options": [
+        "A cada 15 minutos por uma hora e, em seguida, a cada oito horas",
+        "A cada cinco minutos por 15 minutos, depois a cada 15 minutos por duas horas e, em seguida, a cada oito horas",
+        "A cada três minutos por 15 minutos, depois a cada 15 minutos por duas horas e, em seguida, a cada oito horas"
+      ],
+      "correct": 2
+    },
+    {
+      "label": "Dispositivo 2 (iOS):",
+      "options": [
+        "A cada 15 minutos por uma hora e, em seguida, a cada oito horas",
+        "A cada cinco minutos por 15 minutos, depois a cada 15 minutos por duas horas e, em seguida, a cada oito horas",
+        "A cada três minutos por 15 minutos, depois a cada 15 minutos por duas horas e, em seguida, a cada oito horas"
+      ],
+      "correct": 0
+    }
+  ],
+  "explanation": "As frequências foram transcritas das opções destacadas no gabarito."
+},
+{
+  "id": "MD102-Q249",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa avaliar o desempenho dos dispositivos durante a inicialização e identificar modelos que demoram mais que a média. Qual recurso deve usar e em qual portal?",
+  "parts": [
+    {
+      "label": "Usar:",
+      "options": [
+        "Políticas de conformidade",
+        "Diagnóstico de dispositivos",
+        "Análise de endpoints"
+      ],
+      "correct": 2
+    },
+    {
+      "label": "No portal:",
+      "options": [
+        "Centro de administração de aplicativos do Microsoft 365",
+        "Centro de administração do Microsoft Entra",
+        "Centro de administração do Microsoft Intune"
+      ],
+      "correct": 2
+    }
+  ],
+  "explanation": "O gabarito seleciona Análise de endpoints e o Centro de administração do Intune."
+},
+{
+  "id": "MD102-Q250",
+  "domain": 1,
+  "type": "ARRASTAR E SOLTAR",
+  "question": "Você precisa provisionar Cloud PCs Windows 365 Enterprise para que os usuários tenham acesso sem restrições e possam conectar-se às máquinas virtuais da VNet1. Como configurar a política de provisionamento?",
+  "parts": [
+    {
+      "label": "Tipo de ingresso:",
+      "options": [
+        "Ingresso híbrido do Microsoft Entra",
+        "Ingresso do Microsoft Entra"
+      ],
+      "correct": 0
+    },
+    {
+      "label": "Rede:",
+      "options": [
+        "Conexão de rede do Azure",
+        "Rede hospedada pela Microsoft"
+      ],
+      "correct": 0
+    },
+    {
+      "label": "Tipo de licença:",
+      "options": [
+        "Empresarial",
+        "Frontline"
+      ],
+      "correct": 0
+    }
+  ],
+  "explanation": "O gabarito seleciona ingresso híbrido, Conexão de rede do Azure e licença Empresarial."
+},
+{
+  "id": "MD102-Q315",
+  "domain": 1,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa implantar três dispositivos Android: um compartilhado por funcionários para inventário, um atribuído a um único usuário para trabalho e um que permita uso pessoal e profissional com perfil de trabalho. Qual perfil de registro usar?",
+  "parts": [
+    {
+      "label": "Dispositivo 1 (compartilhado por funcionários):",
+      "options": [
+        "Dispositivos dedicados de propriedade da empresa",
+        "Dispositivos de propriedade da empresa com perfil de trabalho",
+        "Dispositivos de usuário totalmente gerenciados de propriedade da empresa",
+        "Dispositivos pessoais com perfil de trabalho"
+      ],
+      "correct": 0
+    },
+    {
+      "label": "Dispositivo 2 (atribuído a um único usuário para trabalho):",
+      "options": [
+        "Dispositivos dedicados de propriedade da empresa",
+        "Dispositivos de propriedade da empresa com perfil de trabalho",
+        "Dispositivos de usuário totalmente gerenciados de propriedade da empresa",
+        "Dispositivos pessoais com perfil de trabalho"
+      ],
+      "correct": 2
+    },
+    {
+      "label": "Dispositivo 3 (uso profissional e pessoal com perfil de trabalho):",
+      "options": [
+        "Dispositivos dedicados de propriedade da empresa",
+        "Dispositivos de propriedade da empresa com perfil de trabalho",
+        "Dispositivos de usuário totalmente gerenciados de propriedade da empresa",
+        "Dispositivos pessoais com perfil de trabalho"
+      ],
+      "correct": 3
+    }
+  ],
+  "explanation": "As seleções confirmadas são dedicado corporativo, totalmente gerenciado corporativo e pessoal com perfil de trabalho."
+},
+{
+  "id": "MD102-Q319",
+  "domain": 3,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa implementar o Microsoft Tunnel para MAM para fornecer acesso a aplicativos corporativos locais. O que implantar primeiro e quais dispositivos podem usar o Tunnel para MAM?",
+  "parts": [
+    {
+      "label": "Implantar:",
+      "options": [
+        "Conector do Intune para Active Directory",
+        "Proxy de aplicativo Microsoft Entra",
+        "Gateway de túnel da Microsoft",
+        "Aplicativo Microsoft Authenticator"
+      ],
+      "correct": 2
+    },
+    {
+      "label": "Tipos de dispositivo:",
+      "options": [
+        "Somente Windows 11",
+        "Somente Windows 11 e Android",
+        "Somente Windows 11 e iOS",
+        "Somente Android e iOS",
+        "Windows 11, Android e iOS"
+      ],
+      "correct": 3
+    }
+  ],
+  "explanation": "O gabarito seleciona Gateway de túnel da Microsoft e dispositivos Android e iOS."
+},
+{
+  "id": "MD102-Q326",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa criar dois grupos dinâmicos: Grupo 1 deve conter dispositivos Windows cujo nome começa com Device; Grupo 2 deve conter dispositivos Microsoft Entra joined ou iPhone. Quais regras usar?",
+  "parts": [
+    {
+      "label": "Grupo 1:",
+      "options": [
+        "(device.deviceTrustType -eq \"AzureAD\")",
+        "(device.displayName -eq \"Device1\") e (device.displayName -eq \"Device2\")",
+        "(device.displayName -startsWith \"Device\") e (device.deviceOSType -eq \"Windows\")"
+      ],
+      "correct": 2
+    },
+    {
+      "label": "Grupo 2:",
+      "options": [
+        "(device.deviceOSType -eq \"iPhone\") e (device.deviceOSType -eq \"Windows\")",
+        "(device.deviceOSType -eq \"iPhone\") ou (device.deviceOSType -eq \"Windows\")",
+        "(device.deviceTrustType -eq \"AzureAD\") ou (device.deviceOSType -eq \"iPhone\")"
+      ],
+      "correct": 2
+    }
+  ],
+  "explanation": "As duas expressões correspondem às regras destacadas no gabarito."
+},
+{
+  "id": "MD102-Q349",
+  "domain": 2,
+  "type": "HOTSPOT",
+  "question": "Você possui dispositivos Windows, iOS e macOS inscritos no Intune e precisa usar coleta de diagnósticos, localização e bloqueio remoto. Quais ações cada dispositivo suporta?",
+  "parts": [
+    {
+      "label": "Dispositivo 1 (Windows):",
+      "options": [
+        "Coletar apenas diagnósticos",
+        "Localizar apenas o dispositivo",
+        "Trava remota apenas",
+        "Coletar apenas diagnósticos e localizar o dispositivo",
+        "Localizar o dispositivo e travar remotamente apenas",
+        "Coletar diagnósticos, localizar o dispositivo e travar remotamente"
+      ],
+      "correct": 5
+    },
+    {
+      "label": "Dispositivo 2 (iOS):",
+      "options": [
+        "Coletar apenas diagnósticos",
+        "Localizar apenas o dispositivo",
+        "Trava remota apenas",
+        "Coletar apenas diagnósticos e localizar o dispositivo",
+        "Localizar o dispositivo e travar remotamente apenas",
+        "Coletar diagnósticos, localizar o dispositivo e travar remotamente"
+      ],
+      "correct": 4
+    },
+    {
+      "label": "Dispositivo 3 (macOS):",
+      "options": [
+        "Coletar apenas diagnósticos",
+        "Localizar apenas o dispositivo",
+        "Trava remota apenas",
+        "Coletar apenas diagnósticos e localizar o dispositivo",
+        "Localizar o dispositivo e travar remotamente apenas",
+        "Coletar diagnósticos, localizar o dispositivo e travar remotamente"
+      ],
+      "correct": 4
+    }
+  ],
+  "explanation": "As opções foram transcritas das três seleções destacadas no gabarito."
+},
+{
+  "id": "MD102-Q351",
+  "domain": 3,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa implementar o Microsoft Tunnel para MAM para fornecer acesso a um aplicativo Web local. O que deve fazer em cada dispositivo?",
+  "parts": [
+    {
+      "label": "Dispositivo 1:",
+      "options": [
+        "Inscreva o dispositivo no Intune",
+        "Instale o aplicativo Intune",
+        "Instale o aplicativo Microsoft Defender para Endpoint"
+      ],
+      "correct": 2
+    },
+    {
+      "label": "Dispositivo 2:",
+      "options": [
+        "Altere a propriedade Propriedade do Dispositivo",
+        "Instale o Edge",
+        "Instale o aplicativo Microsoft Defender para Endpoint"
+      ],
+      "correct": 1
+    }
+  ],
+  "explanation": "O gabarito indica instalar o Microsoft Defender para Endpoint no primeiro dispositivo e o Edge no segundo."
 }
 ];
 const BANKS = { "AB-900": AB900_QUESTIONS, "MD-102": MD102_QUESTIONS };
