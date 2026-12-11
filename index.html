@@ -3901,6 +3901,41 @@ const MD102_QUESTIONS = [
 ],
 "explanation": "Em um dispositivo ingressado no Entra, qualquer usuário do tenant pode entrar. Em um dispositivo apenas registrado, não se entra com a conta do Entra.",
 "context": "Tenant Microsoft Entra contoso.com: Administrador1 (Administrador Global), Administrador2 (Administrador de Dispositivos na Nuvem) e Usuário 1 (sem função). Dispositivos: Dispositivo 1 (Windows 11) e Dispositivo 2 (Android). Ações: associar (join) o Dispositivo1 ao contoso.com com as credenciais do Administrador1; registrar o Dispositivo2 no contoso.com com as credenciais do Administrador2."
+},
+{
+"id":"MD102-Q23",
+"domain":3,
+"type":"ARRASTAR E SOLTAR",
+"question":"Você tem uma assinatura do Microsoft 365 que inclui o Microsoft Intune. Precisa implementar uma solução do Microsoft Defender para Endpoint que imponha a conformidade usando o Acesso Condicional e impeça a execução de scripts suspeitos nos dispositivos. O que deve configurar?",
+"parts":[
+{"label":"Impor a conformidade do Defender para Endpoint usando o Acesso Condicional","options":["Uma política de restrição de dispositivos","Uma linha de base de segurança","Uma regra de redução da superfície de ataque (ASR)","Uma conexão do Intune"],"correct":3},
+{"label":"Impedir a execução de scripts suspeitos nos dispositivos","options":["Uma política de restrição de dispositivos","Uma linha de base de segurança","Uma regra de redução da superfície de ataque (ASR)","Uma conexão do Intune"],"correct":2}
+],
+"explanation":"Gabarito identificado na página de resposta do OCR: conexão do Intune para impor a conformidade do Defender para Endpoint e regra ASR para impedir scripts suspeitos."
+},
+{
+"id":"MD102-Q33",
+"domain":3,
+"type":"LISTA SUSPENSA",
+"question":"Você tem 100 computadores com Windows 10, sem servidores, conectados ao Azure AD. As configurações de atualização são diferentes e alguns computadores estão configurados para atualizações manuais. É necessário gerenciar o Windows Update centralmente, minimizar o tráfego de Internet e reduzir custos. Como configurar a solução?",
+"parts":[
+{"label":"Tecnologia do Windows Update a ser usada","options":["Windows Server Update Services (WSUS)","Microsoft Configuration Manager","Windows Update para Empresas"],"correct":2},
+{"label":"Gerenciar a configuração usando","options":["Um Objeto de Política de Grupo (GPO)","Microsoft Configuration Manager","Microsoft Intune"],"correct":2},
+{"label":"Gerenciar o tráfego usando","options":["Otimização de Entrega","BranchCache","Cache de mesmo nível"],"correct":0}
+],
+"explanation":"As três seleções correspondem ao gabarito apresentado na página de respostas do OCR: Windows Update para Empresas, Microsoft Intune e Otimização de Entrega."
+},
+{
+"id":"MD102-Q38",
+"domain":2,
+"type":"ARRASTAR E SOLTAR",
+"question":"Você possui uma assinatura do Microsoft 365 com dispositivos Windows 10, iOS e Android Enterprise. Precisa garantir que somente dispositivos com firmware ou versões do sistema operacional confiáveis possam acessar recursos de rede. Qual configuração de política de conformidade deve ser aplicada a cada dispositivo?",
+"parts":[
+{"label":"Dispositivo 1 — Windows 10","options":["Exigir BitLocker","Impedir que dispositivos com jailbreak tenham acesso corporativo","Impedir que dispositivos com root tenham acesso corporativo","Exigir que a Inicialização Segura esteja ativada no dispositivo"],"correct":3},
+{"label":"Dispositivo 2 — iOS","options":["Exigir BitLocker","Impedir que dispositivos com jailbreak tenham acesso corporativo","Impedir que dispositivos com root tenham acesso corporativo","Exigir que a Inicialização Segura esteja ativada no dispositivo"],"correct":1},
+{"label":"Dispositivo 3 — Android Enterprise","options":["Exigir BitLocker","Impedir que dispositivos com jailbreak tenham acesso corporativo","Impedir que dispositivos com root tenham acesso corporativo","Exigir que a Inicialização Segura esteja ativada no dispositivo"],"correct":2}
+],
+"explanation":"Gabarito identificado na página de respostas do OCR: Inicialização Segura para Windows, bloqueio de dispositivos com jailbreak para iOS e bloqueio de dispositivos com root para Android."
 }
 ];
 const BANKS = { "AB-900": AB900_QUESTIONS, "MD-102": MD102_QUESTIONS };
