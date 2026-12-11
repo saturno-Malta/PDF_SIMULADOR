@@ -4587,6 +4587,589 @@ const MD102_QUESTIONS = [
     }
   ],
   "explanation": "O gabarito indica instalar o Microsoft Defender para Endpoint no primeiro dispositivo e o Edge no segundo."
+},
+{
+  "id": "MD102-Q192",
+  "domain": 1,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa criar perfis de configuração do Intune para implantar um layout personalizado do Menu Iniciar e renomear a conta de Administrador local. Qual modelo de perfil usar em cada ação?",
+  "parts": [
+    {
+      "label": "Implantar um layout personalizado do Menu Iniciar:",
+      "options": [
+        "Otimização de entrega",
+        "Restrição de dispositivo",
+        "Proteção de endpoint",
+        "Proteção de identidade"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Renomear a conta de Administrador local:",
+      "options": [
+        "Otimização de entrega",
+        "Restrição de dispositivo",
+        "Proteção de endpoint",
+        "Proteção de identidade"
+      ],
+      "correct": 2
+    }
+  ],
+  "explanation": "As opções destacadas são Restrição de dispositivo e Proteção de endpoint."
+},
+{
+  "id": "MD102-Q200",
+  "domain": 1,
+  "type": "HOTSPOT",
+  "question": "Após um usuário criar uma conexão VPN, instalar um aplicativo da Microsoft Store e conectar-se ao Wi-Fi em um computador Windows 10, você executa uma redefinição do Windows Autopilot. Qual será o estado desses itens após o login?",
+  "parts": [
+    {
+      "label": "A conexão Wi-Fi será:",
+      "options": [
+        "Removida",
+        "Mantida e a senha será mantida",
+        "Mantida, mas a senha será redefinida"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "O aplicativo instalado será:",
+      "options": [
+        "Reinstalado ao fazer login",
+        "Removido",
+        "Mantido"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "A conexão VPN será:",
+      "options": [
+        "Removida",
+        "Mantida e as credenciais serão armazenadas em cache",
+        "Mantida, mas as credenciais serão redefinidas"
+      ],
+      "correct": 0
+    }
+  ],
+  "explanation": "O gabarito destaca Wi-Fi mantido com senha, aplicativo removido e VPN removida."
+},
+{
+  "id": "MD102-Q201",
+  "domain": 1,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa executar uma atualização local de vários computadores Windows 10 para Windows 11 usando o MDT. Qual modelo de sequência de tarefas e qual imagem do sistema operacional devem ser usados?",
+  "parts": [
+    {
+      "label": "Modelo de sequência de tarefas:",
+      "options": [
+        "Sequência de Tarefas do Cliente Padrão",
+        "Sequência de Tarefas de Substituição do Cliente Padrão",
+        "Sequência de Tarefas de Atualização do Cliente Padrão"
+      ],
+      "correct": 2
+    },
+    {
+      "label": "Imagem do sistema operacional:",
+      "options": [
+        "Image1.wim",
+        "Image2.wim",
+        "Install.wim"
+      ],
+      "correct": 2
+    }
+  ],
+  "explanation": "O gabarito destaca Sequência de Tarefas de Atualização do Cliente Padrão e Install.wim."
+},
+{
+  "id": "MD102-Q210",
+  "domain": 2,
+  "type": "ARRASTAR E SOLTAR",
+  "question": "Você precisa criar relatórios avançados com consultas e visualizações personalizadas a partir de dados brutos do Intune. Quais três ações executar em sequência?",
+  "parts": [
+    {
+      "label": "Etapa 1:",
+      "options": [
+        "Adquirir uma assinatura do Azure",
+        "Criar um espaço de trabalho do Log Analytics",
+        "Adicionar configurações de diagnóstico"
+      ],
+      "correct": 0
+    },
+    {
+      "label": "Etapa 2:",
+      "options": [
+        "Adquirir uma assinatura do Azure",
+        "Criar um espaço de trabalho do Log Analytics",
+        "Adicionar configurações de diagnóstico"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Etapa 3:",
+      "options": [
+        "Adquirir uma assinatura do Azure",
+        "Criar um espaço de trabalho do Log Analytics",
+        "Adicionar configurações de diagnóstico"
+      ],
+      "correct": 2
+    }
+  ],
+  "explanation": "O gabarito apresenta a sequência: assinatura Azure, workspace do Log Analytics e configurações de diagnóstico."
+},
+{
+  "id": "MD102-Q307",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você usa a consulta Dispositivos do Intune para identificar a versão do Windows em um dispositivo e validar se uma pasta existe na unidade C:. Qual tabela deve ser usada em cada caso?",
+  "parts": [
+    {
+      "label": "Versão do Windows:",
+      "options": [
+        "CPU",
+        "Versão do SO",
+        "Informações do Sistema",
+        "Serviço do Windows"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Pasta:",
+      "options": [
+        "Unidade de Disco",
+        "Informações do Arquivo",
+        "Informações da Memória",
+        "Informações do Sistema"
+      ],
+      "correct": 1
+    }
+  ],
+  "explanation": "As seleções destacadas são Versão do SO e Informações do Arquivo."
+},
+{
+  "id": "MD102-Q309",
+  "domain": 2,
+  "type": "ARRASTAR E SOLTAR",
+  "question": "Você precisa executar ações remotas em dois dispositivos gerenciados pelo Intune. Qual ação deve ser associada a cada dispositivo?",
+  "parts": [
+    {
+      "label": "Dispositivo 1:",
+      "options": [
+        "Excluir",
+        "Recomeçar",
+        "Desativar",
+        "Sincronizar",
+        "Limpar"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Dispositivo 2:",
+      "options": [
+        "Excluir",
+        "Recomeçar",
+        "Desativar",
+        "Sincronizar",
+        "Limpar"
+      ],
+      "correct": 2
+    }
+  ],
+  "explanation": "As linhas do gabarito conectam Recomeçar ao Dispositivo 1 e Desativar ao Dispositivo 2."
+},
+{
+  "id": "MD102-Q312",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você cria um grupo dinâmico que deve incluir apenas dispositivos Windows registrados no Microsoft Entra. Como configurar a regra de associação?",
+  "parts": [
+    {
+      "label": "Propriedade:",
+      "options": [
+        "device.deviceCategory",
+        "device.deviceOwnership",
+        "device.deviceTrustType",
+        "device.managementType"
+      ],
+      "correct": 3
+    },
+    {
+      "label": "Valor:",
+      "options": [
+        "AzureAD",
+        "ServerAD",
+        "Workplace"
+      ],
+      "correct": 2
+    }
+  ],
+  "explanation": "A regra selecionada usa device.managementType com o valor Workplace, junto à condição de sistema operacional Windows."
+},
+{
+  "id": "MD102-Q355",
+  "domain": 3,
+  "type": "LISTA SUSPENSA",
+  "question": "Uma política de configurações de elevação do Endpoint Privilege Management (EPM) está configurada sem política de regras de elevação. Qual será o comportamento das instalações de software e quais dados serão relatados?",
+  "parts": [
+    {
+      "label": "As instalações de software:",
+      "options": [
+        "Serão negadas",
+        "Exigirão aprovação do suporte",
+        "Exigirão confirmação do usuário"
+      ],
+      "correct": 0
+    },
+    {
+      "label": "Dados relatados:",
+      "options": [
+        "Todos os dados de diagnóstico e elevações",
+        "Nenhum dado de diagnóstico ou elevação",
+        "Somente dados de diagnóstico"
+      ],
+      "correct": 0
+    }
+  ],
+  "explanation": "O gabarito seleciona instalações negadas e todos os dados de diagnóstico e elevações."
+},
+{
+  "id": "MD102-Q358",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você planeja usar as ações em massa de diagnóstico Sincronizar e Coletar em 5.000 dispositivos Windows inscritos no Intune. Qual o número máximo de dispositivos por ação?",
+  "parts": [
+    {
+      "label": "Sincronizar:",
+      "options": [
+        "25",
+        "50",
+        "100",
+        "500",
+        "1000"
+      ],
+      "correct": 2
+    },
+    {
+      "label": "Coletar diagnósticos:",
+      "options": [
+        "25",
+        "50",
+        "100",
+        "500",
+        "1000"
+      ],
+      "correct": 0
+    }
+  ],
+  "explanation": "O gabarito destaca 100 para Sincronizar e 25 para Coletar diagnósticos."
+},
+{
+  "id": "MD102-Q359",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa configurar os FQDNs dos registros CNAME EnterpriseEnrollment.contoso.com e EnterpriseRegistration.contoso.com para redirecionar solicitações de registro aos servidores do Intune. Quais sufixos usar?",
+  "parts": [
+    {
+      "label": "EnterpriseEnrollment:",
+      "options": [
+        ".cloud.microsoft",
+        ".manage.microsoft.com",
+        ".onmicrosoft.com",
+        ".windows.net"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "EnterpriseRegistration:",
+      "options": [
+        ".cloud.microsoft",
+        ".manage.microsoft.com",
+        ".onmicrosoft.com",
+        ".windows.net"
+      ],
+      "correct": 3
+    }
+  ],
+  "explanation": "O gabarito destaca .manage.microsoft.com e .windows.net."
+},
+{
+  "id": "MD102-Q369",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você cria uma política de Acesso Condicional para exigir somente métodos MFA sem senha quando administradores acessarem o portal do Azure, Azure PowerShell ou Azure CLI. Como configurar a política?",
+  "parts": [
+    {
+      "label": "Controles de acesso:",
+      "options": [
+        "Defina a concessão para exigir força de autenticação",
+        "Defina a concessão para exigir autenticação multifator",
+        "Defina a sessão para usar restrições impostas pelo aplicativo",
+        "Defina a sessão para usar Controle de Aplicativo de Acesso Condicional"
+      ],
+      "correct": 0
+    },
+    {
+      "label": "Recursos de destino:",
+      "options": [
+        "Serviço de Ponto de Extremidade de Configuração de Credenciais do Azure",
+        "API de Gerenciamento de Serviços do Windows Azure",
+        "Login na Nuvem do Windows"
+      ],
+      "correct": 1
+    }
+  ],
+  "explanation": "As seleções destacadas são força de autenticação e API de Gerenciamento de Serviços do Windows Azure."
+},
+{
+  "id": "MD102-Q394",
+  "domain": 3,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa restringir copiar e colar do Outlook para outros aplicativos e habilitar S/MIME no Outlook em dispositivos iOS. Qual tipo de política configurar para cada requisito?",
+  "parts": [
+    {
+      "label": "Restringir copiar e colar:",
+      "options": [
+        "Política de configuração do aplicativo",
+        "Política de proteção do aplicativo",
+        "Política de conformidade"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Habilitar S/MIME:",
+      "options": [
+        "Política de configuração do aplicativo",
+        "Política de proteção do aplicativo",
+        "Política de conformidade"
+      ],
+      "correct": 0
+    }
+  ],
+  "explanation": "O gabarito indica política de proteção do aplicativo para copiar/colar e política de configuração do aplicativo para S/MIME."
+},
+{
+  "id": "MD102-Q411",
+  "domain": 1,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa criar perfis de configuração do Intune para implantar um layout personalizado do Menu Iniciar e renomear a conta de Administrador local. Qual modelo usar?",
+  "parts": [
+    {
+      "label": "Implantar um layout personalizado do Menu Iniciar:",
+      "options": [
+        "Otimização de entrega",
+        "Restrição de dispositivo",
+        "Proteção de endpoint",
+        "Configurações de BIOS e outras configurações"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Renomear a conta de Administrador local:",
+      "options": [
+        "Otimização de entrega",
+        "Restrição de dispositivo",
+        "Proteção de endpoint",
+        "Configurações de BIOS e outras configurações"
+      ],
+      "correct": 2
+    }
+  ],
+  "explanation": "As opções destacadas são Restrição de dispositivo e Proteção de endpoint."
+},
+{
+  "id": "MD102-Q422",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Em um locatário Microsoft Entra, você possui um dispositivo Windows 11, um dispositivo iOS e um dispositivo Ubuntu Linux. Quais podem ser ingressados no Microsoft Entra e quais podem ser registrados?",
+  "parts": [
+    {
+      "label": "Microsoft Entra ingressado:",
+      "options": [
+        "Somente o Dispositivo 1",
+        "Somente os Dispositivos 1 e 2",
+        "Somente os Dispositivos 1 e 3",
+        "Dispositivo 1, Dispositivo 2 e Dispositivo 3"
+      ],
+      "correct": 0
+    },
+    {
+      "label": "Registrado em contoso.com:",
+      "options": [
+        "Somente os Dispositivos 1 e 2",
+        "Somente os Dispositivos 2 e 3",
+        "Somente os Dispositivos 1 e 3",
+        "Dispositivo 1, Dispositivo 2 e Dispositivo 3"
+      ],
+      "correct": 3
+    }
+  ],
+  "explanation": "O gabarito destaca somente o Dispositivo 1 para ingresso e os três dispositivos para registro."
+},
+{
+  "id": "MD102-Q431",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa usar PowerShell e Microsoft Graph para exportar o relatório de status de dispositivos Windows como CSV e verificar o status da tarefa de exportação. Como completar o script?",
+  "parts": [
+    {
+      "label": "reportName:",
+      "options": [
+        "DeviceCompliance",
+        "DeviceRunStatesByScript",
+        "DevicesWithInventory",
+        "PolicyRunStatesByProactiveRemediation"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "URI de exportação:",
+      "options": [
+        "/deviceAppManagement/mobileApps",
+        "/deviceManagement/deviceConfigurations",
+        "/deviceManagement/reports",
+        "/deviceManagement/reports/exportJobs"
+      ],
+      "correct": 3
+    },
+    {
+      "label": "Método da solicitação:",
+      "options": [
+        "DELETE",
+        "GET",
+        "PATCH",
+        "POST"
+      ],
+      "correct": 3
+    }
+  ],
+  "explanation": "O gabarito destaca DeviceRunStatesByScript, endpoint reports/exportJobs e método POST."
+},
+{
+  "id": "MD102-Q433",
+  "domain": 3,
+  "type": "LISTA SUSPENSA",
+  "question": "Com o Security Copilot e o plug-in do Intune habilitado, você precisa capturar dados de registro, conformidade, malware e contexto de grupo e identificar processos que consomem muita memória. Quais prompts usar?",
+  "parts": [
+    {
+      "label": "Tarefa 1:",
+      "options": [
+        "Analisar um código de erro",
+        "Mostrar o usuário principal",
+        "Mostrar associações de grupo",
+        "Mostrar aplicativos neste dispositivo",
+        "Resumir um dispositivo Intune"
+      ],
+      "correct": 4
+    },
+    {
+      "label": "Tarefa 2:",
+      "options": [
+        "Resumir uma política existente",
+        "Usar a exploração de dados do Copilot",
+        "Usar o Copilot e uma consulta de dispositivo",
+        "Resumir o dispositivo usando o Copilot",
+        "Analisar solicitações do Endpoint Privilege Management"
+      ],
+      "correct": 2
+    }
+  ],
+  "explanation": "O gabarito seleciona Resumir um dispositivo Intune e Usar o Copilot e uma consulta de dispositivo."
+},
+{
+  "id": "MD102-Q434",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa analisar tendências de integridade dos endpoints após uma atualização, comparar as pontuações atuais do Endpoint Analytics com uma linha de base e normalizar falhas de aplicativos pela duração de uso. O que usar?",
+  "parts": [
+    {
+      "label": "Para calcular a regressão da pontuação:",
+      "options": [
+        "Marcadores de linha de base",
+        "Tendências de conformidade do dispositivo",
+        "Insights e recomendações",
+        "Limiar de regressão"
+      ],
+      "correct": 0
+    },
+    {
+      "label": "Para calcular a frequência de falhas do aplicativo:",
+      "options": [
+        "Dispositivos ativos (14 dias)",
+        "Tempo médio até a falha",
+        "Total de falhas (14 dias)",
+        "Duração total de uso (14 dias)"
+      ],
+      "correct": 1
+    }
+  ],
+  "explanation": "O gabarito destaca Marcadores de linha de base e Tempo médio até a falha."
+},
+{
+  "id": "MD102-Q441",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você precisa gerar um relatório do Intune que liste dispositivos afetados por problemas de conformidade e mostre o nome da política e da configuração afetada. O que configurar?",
+  "parts": [
+    {
+      "label": "Tipo de relatório:",
+      "options": [
+        "Conformidade do dispositivo",
+        "Dispositivos e configurações não conformes",
+        "Conformidade com a política",
+        "Conformidade das configurações"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Estado de conformidade da configuração:",
+      "options": [
+        "Conflito",
+        "Erro",
+        "Não conforme",
+        "Não avaliado"
+      ],
+      "correct": 1
+    }
+  ],
+  "explanation": "O gabarito destaca Dispositivos e configurações não conformes e o estado Erro."
+},
+{
+  "id": "MD102-Q444",
+  "domain": 2,
+  "type": "LISTA SUSPENSA",
+  "question": "Você usa PowerShell e Microsoft Graph para exportar um relatório do Intune contendo somente dispositivos ChromeOS ativos e apenas ID, nome e e-mail do usuário mais recente. Como completar o script?",
+  "parts": [
+    {
+      "label": "URI:",
+      "options": [
+        "/deviceManagement/managedDevices",
+        "/deviceManagement/reports/exportJobs",
+        "/users/{user}/ownedDevices",
+        "/deviceAppManagement/mobileApps"
+      ],
+      "correct": 1
+    },
+    {
+      "label": "Filtro:",
+      "options": [
+        "(DeviceId eq \"ACTIVE\")",
+        "(Platform eq \"ChromeOS\")",
+        "(Status eq \"ACTIVE\")",
+        "(ChromeOSDeviceStatus eq \"ACTIVE\")"
+      ],
+      "correct": 3
+    },
+    {
+      "label": "Método da solicitação:",
+      "options": [
+        "DELETE",
+        "GET",
+        "PATCH",
+        "POST"
+      ],
+      "correct": 3
+    }
+  ],
+  "explanation": "O gabarito destaca reports/exportJobs, filtro ChromeOSDeviceStatus eq ACTIVE e método POST."
 }
 ];
 const BANKS = { "AB-900": AB900_QUESTIONS, "MD-102": MD102_QUESTIONS };
