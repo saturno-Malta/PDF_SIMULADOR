@@ -3495,40 +3495,6 @@ const MD102_QUESTIONS = [
         "context": "Tenant Microsoft Entra contoso.com. Admin1 (sem grupo; Administrador Global) e Usuário1 (Grupo1; sem função). Configuração de ingresso/registro: os usuários podem associar dispositivos ao Microsoft Entra = Selecionado: Grupo 1. Dispositivos: Dispositivo1 (Windows 11), Dispositivo2 (Windows 10), Dispositivo3 (Android)."
     },
     {
-        "id": "MD102-Q286",
-        "domain": 1,
-        "type": "SIM/NÃO",
-        "question": "Para cada afirmação, selecione Sim se for verdadeira; caso contrário, Não.",
-        "parts": [
-            {
-                "label": "O Dispositivo 1 pertence apenas ao Grupo 1.",
-                "options": [
-                    "Sim",
-                    "Não"
-                ],
-                "correct": 0
-            },
-            {
-                "label": "O Dispositivo 2 pertence aos Grupos 1 e 2.",
-                "options": [
-                    "Sim",
-                    "Não"
-                ],
-                "correct": 0
-            },
-            {
-                "label": "O Telefone 1 pertence aos Grupos 1 e 3.",
-                "options": [
-                    "Sim",
-                    "Não"
-                ],
-                "correct": 1
-            }
-        ],
-        "explanation": "(O material não traz o quadro de resposta; gabarito calculado.) Device1 começa com 'Dev' (Grupo 1), é AzureAD mas não Android (fora do 3) e não é workplace. Device2 começa com 'Dev' e é registrado (workplace): Grupos 1 e 2. Phone1 é Android (Grupo 1) e registrado (Grupo 2), não AzureAD: não está no Grupo 3.",
-        "context": "Tenant Microsoft Entra contoso.com com grupos dinâmicos: Grupo 1 = (device.displayName -startsWith \"Dev\") ou (device.deviceOSType -eq \"Android\"); Grupo 2 = (device.deviceTrustType -eq \"workplace\"); Grupo 3 = (device.deviceTrustType -eq \"AzureAD\") e (device.deviceOSType -eq \"Android\"). Dispositivos: Device1 (Windows, Entra joined), Device2 (Windows, Entra registered), Phone1 (Android, Entra registered)."
-    },
-    {
         "id": "MD102-Q370",
         "domain": 3,
         "type": "SIM/NÃO",
